@@ -11,7 +11,7 @@
  * (new page, new ?v= number on a form/tool asset). Old saved copies are deleted on activate.
  * Records people fill in live in IndexedDB/localStorage and are never touched by this file.
  */
-var VERSION = '2026-12-22-aitb-3';
+var VERSION = '2026-12-22-fm-1';
 var PRECACHE_NAME = 'ba-precache-' + VERSION;
 var RUNTIME_NAME = 'ba-runtime-' + VERSION;
 var FONT_NAME = 'ba-fonts';
@@ -88,6 +88,13 @@ var PRECACHE = [
     '/ai-toolbox/s-003.html',
     '/ai-toolbox/w-001.html',
     '/ai-toolbox/w-004.html',
+    '/tools/feet-inches-converter.html',
+    '/assets/js/field-tools/field-math-engine.js?v=3',
+    '/assets/js/field-tools/field-math-ui.js?v=4',
+    '/assets/css/field-math.css?v=2',
+    '/tools/slope-grade-calculator.html',
+    '/tools/squaring-calculator.html',
+    '/tools/pipe-fall-calculator.html',
     '/manifest.webmanifest',
     '/public/icons/icon-192.png',
     '/public/icons/icon-512.png'
