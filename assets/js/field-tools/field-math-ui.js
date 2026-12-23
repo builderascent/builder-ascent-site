@@ -33,10 +33,19 @@
     }
     // Puts a minus sign in front of a formatted value only if it is not all zeros.
     function neg(isNeg, txt) { return isNeg && /[1-9]/.test(txt) ? '-' + txt : txt; }
-    // "+5/16"" / "-1 9/16"" / "0"" (no sign when it rounds to zero at 1/16).
+    // Squaring page inch values at 1/32", same convention as the diagonal difference:
+    // exactly zero reads "0"", anything under 1/32" reads "less than 1/32"" (never rounded up to 1/32").
+    var IN32 = 1 / 32;
+    function in32(x) {
+        var a = Math.abs(x);
+        if (a < 1e-9) return '0"';
+        if (a < IN32 - 1e-9) return 'less than 1/32"';
+        return M.formatInches(a, 32);
+    }
+    // "+5/16"" / "-3/32"" / "less than 1/32"" / "0"" (no sign under 1/32").
     function signedIn(x) {
-        var t = M.formatInches(Math.abs(x), 16);
-        return /[1-9]/.test(t) ? (x > 0 ? '+' : '-') + t : t;
+        var t = in32(x);
+        return /^\d/.test(t) && /[1-9]/.test(t) ? (x > 0 ? '+' : '-') + t : t;
     }
 
     // Plain numbers in length boxes mean feet or inches, per the page's unit switch.
@@ -52,7 +61,7 @@
         setErr(id, r.ok || r.empty ? (r.empty && !opts.optional && opts.touched ? r.error : '') : r.error);
         var echo = $(id + '-echo');
         if (echo) {
-            echo.textContent = r.ok ? 'Reads as ' + M.formatFtIn(r.inches, opts.denom || 16) + '  ('+ fmt(r.inches / 12, 4) + ' ft)'
+            echo.textContent = r.ok ? 'Reads as ' + M.formatFtIn(r.inches, opts.denom || 16) + '  (' + fmt(r.inches / 12, 4) + ' ft)'
                 // Fraction with no mark while "Feet" is selected: not computed; show both readings.
                 : r.ambiguous ? 'Reads as either ' + M.formatFtIn(r.asInches, 16) + ' (inches) or ' + M.formatFtIn(r.asFeet, 16) + ' (feet). Not calculated until you add a mark.'
                 : '';
@@ -173,8 +182,10 @@
         function update() {
             var denom = parseInt(radio('denom'), 10) || 16;
             var op = radio('op');
-            var a = readLength('fm-a');
-            var b = op === 'none' ? null : readLength('fm-b');
+            // "Reads as" echoes at 1/32" (the finest choice) so they never round coarser than the
+            // result; the result line rounds to the selected fraction and says how far it moved.
+            var a = readLength('fm-a', { denom: 32 });
+            var b = op === 'none' ? null : readLength('fm-b', { denom: 32 });
             var value = a;
             var negative = false;
             if (op !== 'none') {
@@ -270,9 +281,10 @@
     function initSquare() {
         var list = $('r-345-list');
         function update() {
-            var a = readLength('fm-a');
-            var b = readLength('fm-b');
-            // Measured diagonals are echoed at 1/32" so they agree with the 1/32" match check.
+            // Every length on this page (sides, calculated diagonal, measured diagonals, difference
+            // and offsets) is shown at 1/32", the match tolerance, so the numbers agree with each other.
+            var a = readLength('fm-a', { denom: 32 });
+            var b = readLength('fm-b', { denom: 32 });
             var d1 = readLength('fm-d1', { optional: true, denom: 32 });
             var d2 = readLength('fm-d2', { optional: true, denom: 32 });
             var have = a !== null && b !== null;
@@ -280,9 +292,9 @@
             show('ft-results-body', have);
             if (!have) { setSummary([]); return; }
             var diag = M.diagonal(a, b);
-            setText('r-diag', M.formatFtIn(diag, 16));
+            setText('r-diag', M.formatFtIn(diag, 32));
             setText('r-diag-ft', fmt(diag / 12, 4));
-            setText('r-diag-in', fracIn(diag));
+            setText('r-diag-in', M.formatInches(diag, 32));
 
             var best = M.best345(a, b);
             setText('r-345', best ? best.a + "' - " + best.b + "' - " + best.c + "'" : 'Sides are under 3\' x 4\' - use the diagonal');
@@ -298,8 +310,8 @@
             var checkOn = d1 !== null && d2 !== null;
             show('r-check', checkOn);
             var lines = header('SQUARING');
-            lines.push('Sides: ' + M.formatFtIn(a, 16) + ' x ' + M.formatFtIn(b, 16));
-            lines.push('Diagonal: ' + M.formatFtIn(diag, 16) + '  (' + fmt(diag / 12, 4) + ' ft)');
+            lines.push('Sides: ' + M.formatFtIn(a, 32) + ' x ' + M.formatFtIn(b, 32));
+            lines.push('Diagonal: ' + M.formatFtIn(diag, 32) + '  (' + fmt(diag / 12, 4) + ' ft)');
             if (best) lines.push('Largest 3-4-5 that fits: ' + best.a + "' - " + best.b + "' - " + best.c + "'");
             if (checkOn) {
                 var c = M.diagonalCheck(d1, d2, diag);
@@ -309,7 +321,7 @@
                 setText('r-diff', diffTxt);
                 setText('r-d1-off', signedIn(c.d1Off));
                 setText('r-d2-off', signedIn(c.d2Off));
-                var offTxt = fracIn(Math.abs(c.avgOff)) + ' ' + (c.avgOff > 0 ? 'longer' : 'shorter');
+                var offTxt = in32(c.avgOff) + ' ' + (c.avgOff > 0 ? 'longer' : 'shorter');
                 var msg;
                 if (c.match && c.bothOnTarget) {
                     msg = 'Diagonals match each other to less than 1/32" and the calculated diagonal to within 1/16". With opposite sides equal, the layout is square.';
@@ -320,7 +332,7 @@
                     if (!c.onTarget) msg += ' On average the diagonals are also ' + offTxt + ' than the calculated diagonal \u2014 check your side lengths.';
                 }
                 setText('r-check-text', msg);
-                lines.push('Measured diagonals: ' + M.formatFtIn(d1, 32) + ' / ' + M.formatFtIn(d2, 32) +'  (difference ' + diffTxt + ')');
+                lines.push('Measured diagonals: ' + M.formatFtIn(d1, 32) + ' / ' + M.formatFtIn(d2, 32) + '  (difference ' + diffTxt + ')');
                 lines.push('Vs. calculated: ' + signedIn(c.d1Off) + ' / ' + signedIn(c.d2Off) + (c.match && !c.bothOnTarget || !c.match && !c.onTarget ? '  - check side lengths' : ''));
             }
             lines.push(footerLine);
