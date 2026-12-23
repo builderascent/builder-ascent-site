@@ -275,7 +275,6 @@ input[type="time"].ft-input { color-scheme: dark; }
     margin-bottom: 14px;
 }
 .ft-order-label { font-size: 0.78rem; font-weight: 800; letter-spacing: 1.2px; color: var(--copper-hover); }
-.ft-results .ft-order-label { color: var(--silver-text); }
 .ft-order-value {
     font-family: var(--font-heading);
     font-size: 2.6rem;
