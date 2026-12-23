@@ -11,7 +11,7 @@
  * (new page, new ?v= number on a form/tool asset). Old saved copies are deleted on activate.
  * Records people fill in live in IndexedDB/localStorage and are never touched by this file.
  */
-var VERSION = '2026-12-23-a1-1';
+var VERSION = '2026-12-23-a11y-1';
 var PRECACHE_NAME = 'ba-precache-' + VERSION;
 var RUNTIME_NAME = 'ba-runtime-' + VERSION;
 var FONT_NAME = 'ba-fonts';
@@ -27,7 +27,7 @@ var PRECACHE = [
     '/daily-system.html',
     '/forms/index.html',
     '/forms/',
-    '/assets/css/field-tools.css?v=5',
+    '/assets/css/field-tools.css?v=6',
     '/assets/css/field-forms.css?v=9',
     '/forms/safety-planning/index.html',
     '/forms/safety-planning/',
