@@ -40,7 +40,7 @@
     left: 12px; top: -60px;
     z-index: 100;
     background: var(--copper);
-    color: #fff;
+    color: var(--on-copper);
     padding: 12px 18px;
     border-radius: 4px;
     font-weight: 700;
@@ -153,7 +153,7 @@ fieldset.ft-card > legend.ft-card-title + * { clear: both; }
     width: 26px; height: 26px;
     border-radius: 50%;
     background: var(--copper);
-    color: #fff;
+    color: var(--on-copper);
     font-size: 0.85rem;
     margin-right: 6px;
 }
@@ -386,7 +386,7 @@ input[type="time"].ft-input { color-scheme: dark; }
     cursor: pointer;
     border: 2px solid transparent;
 }
-.ft-btn--primary { background: var(--copper); color: #fff; }
+.ft-btn--primary { background: var(--copper); color: var(--on-copper); }
 .ft-btn--primary:hover { background: var(--copper-hover); }
 .ft-btn--ghost { background: transparent; color: var(--silver-white); border-color: var(--steel-border-bright); }
 .ft-btn:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--copper-glow); }

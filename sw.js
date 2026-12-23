@@ -11,7 +11,7 @@
  * (new page, new ?v= number on a form/tool asset). Old saved copies are deleted on activate.
  * Records people fill in live in IndexedDB/localStorage and are never touched by this file.
  */
-var VERSION = '2026-12-23-fm-2';
+var VERSION = '2026-12-23-a1-1';
 var PRECACHE_NAME = 'ba-precache-' + VERSION;
 var RUNTIME_NAME = 'ba-runtime-' + VERSION;
 var FONT_NAME = 'ba-fonts';
@@ -19,17 +19,16 @@ var FONT_NAME = 'ba-fonts';
 var PRECACHE = [
     '/',
     '/index.html',
-    '/assets/css/style.css?v=5',
+    '/assets/css/style.css?v=6',
     '/public/logos/approved/builder-ascent-favicon.png',
     '/public/icons/apple-touch-icon.png',
     '/offline.html',
     '/blueprint.html',
-    '/assets/css/style.css?v=2',
     '/daily-system.html',
     '/forms/index.html',
     '/forms/',
-    '/assets/css/field-tools.css?v=4',
-    '/assets/css/field-forms.css?v=8',
+    '/assets/css/field-tools.css?v=5',
+    '/assets/css/field-forms.css?v=9',
     '/forms/safety-planning/index.html',
     '/forms/safety-planning/',
     '/assets/js/field-forms/ff-core.js?v=1',
@@ -72,7 +71,7 @@ var PRECACHE = [
     '/ai-toolbox/index.html',
     '/ai-toolbox/',
     '/assets/js/ai-toolbox.js?v=1',
-    '/assets/css/ai-toolbox.css?v=2',
+    '/assets/css/ai-toolbox.css?v=3',
     '/ai-toolbox/prompts/index.html',
     '/ai-toolbox/prompts/',
     '/ai-toolbox/skills/index.html',
