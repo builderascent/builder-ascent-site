@@ -17,7 +17,7 @@
 .fm-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; font-variant-numeric: tabular-nums; }
 .fm-list li { font-size: 0.92rem; color: var(--silver-white); padding: 4px 0; border-bottom: 1px solid var(--steel-divider); }
 .fm-list li.fm-muted { color: var(--silver-muted); }
-.fm-list li.fm-best { color: var(--copper-hover); font-weight: 700; }
+.fm-list li.fm-best { color: var(--ft-user); font-weight: 700; } /* lighter copper: passes 4.5:1 on the results card */
 
 .fm-warning {
     margin: 12px 0 0; padding: 10px 12px; border-left: 3px solid var(--ft-error);

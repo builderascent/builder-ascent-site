@@ -3239,9 +3239,9 @@ body {
 
 .start-step-num {
     font-family: var(--font-heading);
-    font-size: 1.1rem;
+    font-size: 1.2rem; /* 19.2px at 900 = large text */
     font-weight: 900;
-    color: var(--copper);
+    color: var(--copper-hover);
     background: var(--copper-subtle);
     border: 1px solid var(--copper-border);
     width: 38px;
