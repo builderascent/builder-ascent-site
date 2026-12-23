@@ -11,7 +11,7 @@
  * (new page, new ?v= number on a form/tool asset). Old saved copies are deleted on activate.
  * Records people fill in live in IndexedDB/localStorage and are never touched by this file.
  */
-var VERSION = '2026-12-23-a11y-1';
+var VERSION = '2026-12-23-a11y-2';
 var PRECACHE_NAME = 'ba-precache-' + VERSION;
 var RUNTIME_NAME = 'ba-runtime-' + VERSION;
 var FONT_NAME = 'ba-fonts';
@@ -19,7 +19,7 @@ var FONT_NAME = 'ba-fonts';
 var PRECACHE = [
     '/',
     '/index.html',
-    '/assets/css/style.css?v=6',
+    '/assets/css/style.css?v=7',
     '/public/logos/approved/builder-ascent-favicon.png',
     '/public/icons/apple-touch-icon.png',
     '/offline.html',
@@ -90,7 +90,7 @@ var PRECACHE = [
     '/tools/feet-inches-converter.html',
     '/assets/js/field-tools/field-math-engine.js?v=3',
     '/assets/js/field-tools/field-math-ui.js?v=5',
-    '/assets/css/field-math.css?v=2',
+    '/assets/css/field-math.css?v=3',
     '/tools/slope-grade-calculator.html',
     '/tools/squaring-calculator.html',
     '/tools/pipe-fall-calculator.html',
