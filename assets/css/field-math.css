@@ -1,0 +1,62 @@
+/* Builder Ascent Field Tools - Field Math pages (v1). Loads after field-tools.css. */
+
+.fm-echo { color: var(--copper-hover); font-size: 0.84rem; margin: 6px 0 0; font-variant-numeric: tabular-nums; min-height: 1.2em; }
+.fm-echo:empty { min-height: 0; margin: 0; }
+
+.fm-formats { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+.fm-formats li {
+    font-size: 0.8rem; color: var(--silver-muted);
+    border: 1px solid var(--steel-divider); border-radius: 4px; padding: 3px 8px;
+    font-variant-numeric: tabular-nums;
+}
+.fm-notation { margin: 8px 0 16px; }
+
+.fm-example { margin-top: 14px; }
+.ft-segment.fm-segment--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.fm-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; font-variant-numeric: tabular-nums; }
+.fm-list li { font-size: 0.92rem; color: var(--silver-white); padding: 4px 0; border-bottom: 1px solid var(--steel-divider); }
+.fm-list li.fm-muted { color: var(--silver-muted); }
+.fm-list li.fm-best { color: var(--copper-hover); font-weight: 700; }
+
+.fm-warning {
+    margin: 12px 0 0; padding: 10px 12px; border-left: 3px solid var(--ft-error);
+    background: rgba(255, 255, 255, 0.03); color: var(--silver-white); font-size: 0.9rem; line-height: 1.45;
+}
+
+/* Plain reference tables (always a table, scrolls sideways on small screens) */
+.fm-table-wrap { overflow-x: auto; margin-top: 10px; -webkit-overflow-scrolling: touch; }
+.fm-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; min-width: 280px; }
+.fm-table th, .fm-table td {
+    text-align: left; padding: 8px 10px; font-size: 0.9rem; color: var(--silver-white);
+    border-bottom: 1px solid var(--steel-divider);
+}
+.fm-table thead th { color: var(--silver-muted); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; }
+.fm-table tbody th { color: var(--copper-hover); font-weight: 700; }
+
+/* How it works / formula block */
+.fm-how p, .fm-how li { color: var(--silver-white); font-size: 0.95rem; line-height: 1.6; }
+.fm-how ul, .fm-how ol { padding-left: 1.2em; margin: 8px 0; }
+.fm-formula {
+    display: block; margin: 10px 0; padding: 10px 12px; border-radius: 4px;
+    background: rgba(255, 255, 255, 0.04); border: 1px solid var(--steel-divider);
+    font-family: Consolas, 'Courier New', monospace; font-size: 0.92rem; color: var(--silver-white);
+    white-space: pre-wrap;
+}
+
+/* Other Field Math tools */
+.fm-cross-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+@media (min-width: 640px) { .fm-cross-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fm-cross-link {
+    display: block; padding: 14px 16px; border-radius: 6px; text-decoration: none;
+    border: 1px solid var(--steel-divider); background: rgba(255, 255, 255, 0.02);
+    color: var(--silver-white); transition: border-color 0.2s ease;
+}
+.fm-cross-link:hover, .fm-cross-link:focus-visible { border-color: var(--copper); }
+.fm-cross-link strong { display: block; color: var(--copper-hover); font-family: var(--font-heading); font-size: 0.95rem; letter-spacing: 0.02em; }
+.fm-cross-link span { display: block; font-size: 0.86rem; color: var(--silver-muted); margin-top: 4px; }
+.fm-cross-link[aria-current="page"] { border-color: var(--copper); opacity: 0.75; }
+
+@media print {
+    .navbar, .footer, .ft-actions, .fm-cross, .ft-skip-link { display: none !important; }
+}
