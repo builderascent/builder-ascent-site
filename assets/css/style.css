@@ -35,6 +35,9 @@
     --copper-subtle: rgba(196, 110, 61, 0.14);
     --copper-border: rgba(196, 110, 61, 0.35);
     --copper-glow: rgba(196, 110, 61, 0.25);
+
+    /* Text and icons on copper / copper-hover fills (dark label passes WCAG AA) */
+    --on-copper: var(--surface-1);
 }
 
 html, body {
@@ -303,7 +306,7 @@ body {
 
 .btn-primary {
     background-color: var(--copper);
-    color: var(--text-light) !important;
+    color: var(--on-copper) !important;
 }
 
 .btn-primary:hover {
@@ -317,7 +320,7 @@ body {
 
 .btn-copper {
     background-color: var(--copper);
-    color: white;
+    color: var(--on-copper);
 }
 
 .btn-copper:hover {
@@ -1923,7 +1926,7 @@ body {
             top: 25px;
             right: 25px;
             background: var(--copper);
-            color: white;
+            color: var(--on-copper);
             padding: 6px 14px;
             font-size: 0.7rem;
             font-weight: 800;
@@ -2010,7 +2013,7 @@ body {
             box-shadow: 0 0 20px rgba(196, 110, 61, 0.6) !important;
             transform: translateY(-5px) !important;
             background-color: var(--copper) !important;
-            color: white !important;
+            color: var(--on-copper) !important;
             border-color: var(--copper) !important;
         }
 
@@ -2195,7 +2198,7 @@ body {
             width: 100%;
             padding: 14px;
             background-color: var(--copper);
-            color: white;
+            color: var(--on-copper);
             text-decoration: none;
             font-weight: 600;
             border-radius: 4px;
@@ -2562,7 +2565,7 @@ body {
         
         .resource-link:hover {
             background-color: var(--copper);
-            color: white;
+            color: var(--on-copper);
             border-color: var(--copper);
         }
         
@@ -2652,11 +2655,13 @@ body {
         
         .start-here-btn:hover {
             background-color: var(--copper);
+            color: var(--on-copper);
         }
-        
+
         .start-here-btn.primary {
             background-color: var(--copper);
             border-color: var(--copper);
+            color: var(--on-copper);
         }
         
         .start-here-btn.primary:hover {
@@ -2874,7 +2879,7 @@ body {
             width: 100%;
             padding: 16px;
             background-color: var(--copper);
-            color: white;
+            color: var(--on-copper);
             border: none;
             border-radius: 4px;
             font-size: 1.1rem;
@@ -3599,7 +3604,7 @@ body {
 }
 
 .calc-tab.active {
-    color: #ffffff;
+    color: var(--on-copper);
     background-color: var(--copper);
     box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.2);
 }
