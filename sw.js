@@ -11,7 +11,7 @@
  * (new page, new ?v= number on a form/tool asset). Old saved copies are deleted on activate.
  * Records people fill in live in IndexedDB/localStorage and are never touched by this file.
  */
-var VERSION = '2026-12-22-aitb-1';
+var VERSION = '2026-12-22-aitb-2';
 var PRECACHE_NAME = 'ba-precache-' + VERSION;
 var RUNTIME_NAME = 'ba-runtime-' + VERSION;
 var FONT_NAME = 'ba-fonts';
@@ -72,7 +72,7 @@ var PRECACHE = [
     '/ai-toolbox/index.html',
     '/ai-toolbox/',
     '/assets/js/ai-toolbox.js?v=1',
-    '/assets/css/ai-toolbox.css?v=1',
+    '/assets/css/ai-toolbox.css?v=2',
     '/ai-toolbox/prompts/index.html',
     '/ai-toolbox/prompts/',
     '/ai-toolbox/skills/index.html',

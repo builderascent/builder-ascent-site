@@ -19,6 +19,7 @@
 .ai-page .ai-inline-link:focus-visible,
 .ai-page summary:focus-visible,
 .ai-page .ai-prompt:focus-visible,
+.ai-page .ai-step-prompt:focus-visible,
 .ai-page .ft-input:focus-visible { outline: 3px solid var(--ft-estimate); outline-offset: 3px; }
 .ai-page main:focus { outline: none; }
 .ai-inline-link { color: var(--copper-hover); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
