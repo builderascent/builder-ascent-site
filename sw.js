@@ -11,7 +11,7 @@
  * (new page, new ?v= number on a form/tool asset). Old saved copies are deleted on activate.
  * Records people fill in live in IndexedDB/localStorage and are never touched by this file.
  */
-var VERSION = '2026-11-21-2';
+var VERSION = '2026-12-22-aitb-1';
 var PRECACHE_NAME = 'ba-precache-' + VERSION;
 var RUNTIME_NAME = 'ba-runtime-' + VERSION;
 var FONT_NAME = 'ba-fonts';
@@ -69,6 +69,25 @@ var PRECACHE = [
     '/tools/material-takeoff.html',
     '/assets/js/field-tools/takeoff-engine.js?v=1',
     '/assets/js/field-tools/takeoff-ui.js?v=1',
+    '/ai-toolbox/index.html',
+    '/ai-toolbox/',
+    '/assets/js/ai-toolbox.js?v=1',
+    '/assets/css/ai-toolbox.css?v=1',
+    '/ai-toolbox/prompts/index.html',
+    '/ai-toolbox/prompts/',
+    '/ai-toolbox/skills/index.html',
+    '/ai-toolbox/skills/',
+    '/ai-toolbox/workflows/index.html',
+    '/ai-toolbox/workflows/',
+    '/ai-toolbox/p-001.html',
+    '/ai-toolbox/p-002.html',
+    '/ai-toolbox/p-003.html',
+    '/ai-toolbox/p-004.html',
+    '/ai-toolbox/p-005.html',
+    '/ai-toolbox/s-002.html',
+    '/ai-toolbox/s-003.html',
+    '/ai-toolbox/w-001.html',
+    '/ai-toolbox/w-004.html',
     '/manifest.webmanifest',
     '/public/icons/icon-192.png',
     '/public/icons/icon-512.png'
