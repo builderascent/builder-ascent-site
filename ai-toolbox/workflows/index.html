@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction AI Workflows: OAC &amp; Look-Ahead | Builder Ascent</title>
+    <meta name="description" content="Step-by-step weekly workflows for OAC meeting prep and look-ahead constraint removal, using AI prompts with Builder Ascent Field Forms. Human decisions marked.">
+
+    <link rel="stylesheet" href="../../assets/css/style.css?v=2">
+    <link rel="stylesheet" href="../../assets/css/field-tools.css?v=4">
+    <link rel="stylesheet" href="../../assets/css/ai-toolbox.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../../public/logos/approved/builder-ascent-favicon.png">
+
+    <meta property="og:title" content="Construction AI Workflows: OAC &amp; Look-Ahead | Builder Ascent">
+    <meta property="og:description" content="Step-by-step weekly workflows for OAC meeting prep and look-ahead constraint removal, using AI prompts with Builder Ascent Field Forms. Human decisions marked.">
+    <meta property="og:image" content="https://builderascent.com/public/images/hero-mountain-v2.png">
+    <meta property="og:url" content="https://builderascent.com/ai-toolbox/workflows/">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#0a0e17">
+    <link rel="apple-touch-icon" href="/public/icons/apple-touch-icon.png">
+    <link rel="canonical" href="https://builderascent.com/ai-toolbox/workflows/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Builder Ascent">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Toolbox","item":"https://builderascent.com/ai-toolbox/"},{"@type":"ListItem","position":2,"name":"Workflows","item":"https://builderascent.com/ai-toolbox/workflows/"}]}</script>
+</head>
+<body class="ft-page ai-page">
+
+    <a class="ft-skip-link" href="#ai-main">Skip to the AI Toolbox</a>
+
+    <!-- Navbar (same as site pages, paths adjusted for this folder) -->
+    <nav class="navbar" id="main-navbar">
+        <div class="container navbar-container">
+            <a href="../../index.html" class="logo" aria-label="Builder Ascent Home">
+                <img src="../../public/logos/approved/builder-ascent-logo-header.png" alt="Builder Ascent Logo" style="max-height: 55px; width: auto; object-fit: contain;">
+            </a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation Menu" aria-expanded="false" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="nav-list">
+                <a href="../../forms/index.html" class="nav-link">FIELD FORMS</a>
+                <a href="../../tools/index.html" class="nav-link">FIELD TOOLS</a>
+
+                <div class="nav-item dropdown">
+                    <button class="dropdown-toggle" type="button" aria-expanded="false">
+                        LEARN <span class="chevron">&#9662;</span>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="../../daily-system.html" class="dropdown-link">Daily Builder System</a>
+                        <a href="../../ai-toolbox/index.html" class="dropdown-link" aria-current="page">AI Toolbox</a>
+                        <a href="../../training.html" class="dropdown-link">Training</a>
+                        <a href="../../blog.html" class="dropdown-link">Field Notes</a>
+                        <a href="../../resources.html" class="dropdown-link">Career Resources</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <button class="dropdown-toggle" type="button" aria-expanded="false">
+                        ABOUT <span class="chevron">&#9662;</span>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="../../about.html" class="dropdown-link">Mission &amp; Story</a>
+                        <a href="../../contact.html" class="dropdown-link">Contact</a>
+                    </div>
+                </div>
+
+                <a href="../../blueprint.html" class="btn btn-primary nav-cta">GET THE BLUEPRINT</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="ft-hero">
+        <div class="container">
+            <span class="ft-eyebrow">BUILDER ASCENT AI TOOLBOX</span>
+            <h1 class="ft-title"><span class="text-metallic">AI</span> <span class="text-copper">WORKFLOWS</span></h1>
+            <p class="ft-lede">Step-by-step routines with AI steps and human approval points.</p>
+        </div>
+    </header>
+
+    <main id="ai-main" class="ft-main ft-hub" tabindex="-1">
+        <div class="container ft-container">
+            <div>
+                <nav class="ft-breadcrumb" aria-label="Breadcrumb"><a href="../index.html">AI Toolbox</a> <span aria-hidden="true">/</span> <span aria-current="page">Workflows</span></nav>
+                <nav class="ft-jump ai-switcher" aria-label="AI Toolbox libraries"><a href="../index.html">All resources</a> <a href="../prompts/index.html">Prompts (5)</a> <a href="../skills/index.html">Skills (2)</a> <a href="../workflows/index.html" aria-current="page">Workflows (2)</a></nav>
+            </div>
+
+            <section class="ft-hub-intro" aria-labelledby="ai-how-title">
+                <h2 class="ft-hub-h2" id="ai-how-title">How workflows work</h2>
+                <ul class="ft-hub-points">
+                    <li>Run it at the trigger point it lists.</li>
+                    <li>Each step names who owns it.</li>
+                    <li>Stop at every decision gate until the named person approves.</li>
+                </ul>
+            </section>
+
+            <section class="ai-finder" aria-labelledby="ai-find-title">
+                <h2 class="ft-hub-h2" id="ai-find-title">All resources</h2>
+                <div class="ai-finder-controls" hidden>
+                    <form class="ai-finder-row" role="search" action="#" onsubmit="return false">
+                        <div class="ft-field ai-search">
+                            <label class="ft-label" for="ai-q">Search the AI Toolbox</label>
+                            <input class="ft-input ft-input--text" id="ai-q" type="search" autocomplete="off" placeholder="e.g. RFI, daily report, look-ahead" aria-describedby="ai-count">
+                        </div>
+                    </form>
+                    <details class="ai-filter-more">
+                        <summary>Filter by role</summary>
+                        <div class="ai-filter" role="group" aria-label="Role">
+                            <div class="ft-chips">
+                                <button type="button" class="ft-chip" aria-pressed="false" data-filter="role" data-value="superintendent">Superintendent</button>
+                                <button type="button" class="ft-chip" aria-pressed="false" data-filter="role" data-value="foreman">Foreman</button>
+                                <button type="button" class="ft-chip" aria-pressed="false" data-filter="role" data-value="project-manager">Project Manager</button>
+                                <button type="button" class="ft-chip" aria-pressed="false" data-filter="role" data-value="assistant-project-manager">Assistant PM</button>
+                                <button type="button" class="ft-chip" aria-pressed="false" data-filter="role" data-value="project-engineer">Project Engineer</button>
+                                <button type="button" class="ft-chip" aria-pressed="false" data-filter="role" data-value="field-engineer">Field Engineer</button>
+                            </div>
+                        </div>
+                    </details>
+                    <button type="button" class="ft-link-btn ai-clear" hidden>Clear search and filters</button>
+                </div>
+                <p class="ai-count" id="ai-count" role="status" aria-live="polite">2 resources</p>
+            </section>
+            <ul class="ai-results" data-ai-results>
+                <li data-type="workflow" data-roles="project-manager assistant-project-manager project-engineer superintendent" data-search="weekly oac meeting preparation &amp; follow-up a repeatable weekly routine for the owner-architect-contractor (oac) meeting: gather the open items, draft the agenda, capture notes, then turn them into reviewed minutes, an action log and follow-up emails. people review and approve everything before it goes out. w-001 oac-meeting meeting-minutes action-log agenda follow-up weekly-routine oac meeting meeting minutes action log agenda follow up weekly routine project manager assistant pm project engineer superintendent communication documentation planning &amp; scheduling design coordination current 3-week look-ahead open rfi list open submittal list open and pending change orders last meeting&#39;s minutes and action items your raw notes from this meeting your company&#39;s minutes format or template workflow">
+                    <article class="ai-card" aria-labelledby="card-w-001">
+                      <p class="ai-card-head"><span class="ai-type ai-type--workflow">Workflow</span> <span class="ai-id">W-001</span></p>
+                      <h3 class="ai-card-title" id="card-w-001"><a href="../w-001.html">Weekly OAC Meeting Preparation &amp; Follow-Up</a></h3>
+                      <p class="ai-card-sum">A repeatable weekly routine for the owner-architect-contractor (OAC) meeting: gather the open items, draft the agenda, capture notes, then turn them into reviewed minutes, an action log and follow-up emails. People review and approve everything before it goes out.</p>
+                      <p class="ai-card-roles"><span class="ft-sr-only">Intended for: </span>For: Project Manager, Assistant PM, Project Engineer, Superintendent</p>
+                      <p class="ai-card-meta"><span class="ai-support">Copy &amp; paste</span> · Version 1.1.1 · Reviewed <time datetime="2026-12-22">Dec 22, 2026</time></p>
+                    </article>
+                </li>
+                <li data-type="workflow" data-roles="superintendent foreman project-engineer field-engineer project-manager" data-search="weekly look-ahead and constraint removal a weekly routine for keeping the 3-week look-ahead honest: update it, have ai check it for missing constraints and predecessors, build a constraint list with an owner and need-by date for each, confirm with the foremen, then roll it forward. w-004 look-ahead constraints weekly-planning foreman-huddle make-ready lean look ahead constraints weekly planning foreman huddle make ready lean superintendent foreman project engineer field engineer project manager planning &amp; scheduling field operations lean leadership current 3-week look-ahead last week&#39;s constraint list open rfis, submittals and expected deliveries that affect the next three weeks inspections and permits needed in the window foremen input workflow">
+                    <article class="ai-card" aria-labelledby="card-w-004">
+                      <p class="ai-card-head"><span class="ai-type ai-type--workflow">Workflow</span> <span class="ai-id">W-004</span></p>
+                      <h3 class="ai-card-title" id="card-w-004"><a href="../w-004.html">Weekly Look-Ahead and Constraint Removal</a></h3>
+                      <p class="ai-card-sum">A weekly routine for keeping the 3-week look-ahead honest: update it, have AI check it for missing constraints and predecessors, build a constraint list with an owner and need-by date for each, confirm with the foremen, then roll it forward.</p>
+                      <p class="ai-card-roles"><span class="ft-sr-only">Intended for: </span>For: Superintendent, Foreman, Project Engineer, Field Engineer, Project Manager</p>
+                      <p class="ai-card-meta"><span class="ai-support">Copy &amp; paste</span> · Version 1.0.2 · Reviewed <time datetime="2026-12-22">Dec 22, 2026</time></p>
+                    </article>
+                </li>
+            </ul>
+            <div class="ft-cat-empty ai-empty" hidden>
+                <p>No resources match that search and filter.</p>
+                <button type="button" class="ft-link-btn ai-clear">Clear search and filters</button>
+            </div>
+
+            <section class="ft-hub-intro" aria-labelledby="ai-resp-title">
+                <h2 class="ft-hub-h2" id="ai-resp-title">How to use AI responsibly on the job</h2>
+                <ul class="ft-hub-points">
+                    <li><strong>Follow your company&#39;s AI policy.</strong> Use only AI tools your company has approved. Don&#39;t paste confidential owner or client documents, contract pricing, or workers&#39; personal information into anything else.</li>
+                    <li><strong>Treat every answer as a first draft.</strong> It came from something that wasn&#39;t on your site and doesn&#39;t know your contract.</li>
+                    <li><strong>Check every number, name and date</strong> against your notes, drawings, logs and schedule.</li>
+                    <li><strong>The project documents still rule.</strong> Approved drawings and specs, licensed engineers and architects, code officials, your site safety program and the people with signing authority govern the work. AI doesn&#39;t change that.</li>
+                    <li><strong>Use the check list on every resource</strong> before you send, sign or act on anything.</li>
+                </ul>
+            </section>
+
+            <section class="ft-hub-cross" aria-labelledby="ai-cross-title">
+                <h2 class="ft-hub-h2" id="ai-cross-title">Works with the Field Forms</h2>
+                <p>Many of these resources help you write or check the records you keep in the Interactive Field Forms: the daily report, RFI and change order logs, and the 3-week look-ahead.</p>
+                <a class="ft-btn ft-btn--ghost ft-hub-cross-btn" href="../../forms/index.html">Go to Interactive Field Forms</a>
+            </section>
+
+            <p class="ft-disclaimer">Builder Ascent AI Toolbox resources are drafting and checking aids. AI tools can be wrong, leave things out, or change details. You are responsible for verifying anything you use against your project documents, contract, company procedures and site safety requirements. Not legal, engineering or safety advice.</p>
+        </div>
+    </main>
+
+    <!-- Footer (same as site pages, paths adjusted for this folder) -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-col footer-col-brand">
+                    <a href="../../index.html" class="footer-logo" aria-label="Builder Ascent Home">
+                        <img src="../../public/logos/approved/builder-ascent-logo-footer.png" alt="Builder Ascent Logo" style="max-height: 48px; width: auto; object-fit: contain;">
+                    </a>
+                    <p class="footer-tagline">BUILT TO RISE</p>
+                    <p class="footer-mission">
+                        Practical training, field systems, and leadership development for commercial construction. Better People. Better Leadership. Better Projects. Building a Better Industry.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">FIELD WORK</h4>
+                    <ul class="footer-nav">
+                        <li><a href="../../forms/index.html">Interactive Field Forms</a></li>
+                        <li><a href="../../tools/index.html">Field Tools</a></li>
+                        <li><a href="../../daily-system.html">Daily Builder System</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">LEARN</h4>
+                    <ul class="footer-nav">
+                        <li><a href="../../ai-toolbox/index.html" aria-current="page">AI Toolbox</a></li>
+                        <li><a href="../../training.html">Training</a></li>
+                        <li><a href="../../blog.html">Field Notes</a></li>
+                        <li><a href="../../resources.html">Career Resources</a></li>
+                        <li><a href="../../blueprint.html">Field Blueprint</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">COMPANY</h4>
+                    <ul class="footer-nav">
+                        <li><a href="../../about.html">Mission &amp; Story</a></li>
+                        <li><a href="../../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 Builder Ascent. All rights reserved.</p>
+                <p class="footer-motto">Built for commercial construction.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Site navigation script (same as other pages) -->
+    <script>
+        (function() {
+            const menuToggle = document.getElementById('mobile-menu');
+            const navLinks = document.getElementById('nav-list');
+
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', function() {
+                    const isActive = menuToggle.classList.toggle('active');
+                    navLinks.classList.toggle('active');
+                    menuToggle.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+                    document.body.style.overflow = isActive ? 'hidden' : '';
+                });
+
+                const dropdowns = navLinks.querySelectorAll('.nav-item.dropdown');
+                dropdowns.forEach(function(dropdown) {
+                    const toggle = dropdown.querySelector('.dropdown-toggle');
+                    if (toggle) {
+                        toggle.addEventListener('click', function(e) {
+                            if (window.innerWidth <= 991) {
+                                e.preventDefault();
+                                e.stopPropagation();
+                                const wasActive = dropdown.classList.contains('active');
+                                dropdowns.forEach(function(d) {
+                                    if (d !== dropdown) {
+                                        d.classList.remove('active');
+                                        const otherToggle = d.querySelector('.dropdown-toggle');
+                                        if (otherToggle) otherToggle.setAttribute('aria-expanded', 'false');
+                                    }
+                                });
+                                dropdown.classList.toggle('active', !wasActive);
+                                toggle.setAttribute('aria-expanded', wasActive ? 'false' : 'true');
+                            }
+                        });
+                    }
+                });
+
+                navLinks.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', function() {
+                        menuToggle.classList.remove('active');
+                        navLinks.classList.remove('active');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                        dropdowns.forEach(function(d) {
+                            d.classList.remove('active');
+                            const toggle = d.querySelector('.dropdown-toggle');
+                            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+                        });
+                    });
+                });
+            }
+        })();
+    </script>
+    <script src="../../assets/js/ai-toolbox.js?v=1"></script>
+    <script>if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); }); }</script>
+</body>
+</html>

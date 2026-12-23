@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Field Documentation Reviewer – AI Skill | Builder Ascent</title>
+    <meta name="description" content="An installable Agent Skill that reviews a daily report, JHA or pre-task plan, or inspection note for completeness and clarity. It lists missing items, unclear…">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2">
+    <link rel="stylesheet" href="../assets/css/field-tools.css?v=4">
+    <link rel="stylesheet" href="../assets/css/ai-toolbox.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../public/logos/approved/builder-ascent-favicon.png">
+
+    <meta property="og:title" content="Field Documentation Reviewer – AI Skill | Builder Ascent">
+    <meta property="og:description" content="An installable Agent Skill that reviews a daily report, JHA or pre-task plan, or inspection note for completeness and clarity. It lists missing items, unclear…">
+    <meta property="og:image" content="https://builderascent.com/public/images/hero-mountain-v2.png">
+    <meta property="og:url" content="https://builderascent.com/ai-toolbox/s-002.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#0a0e17">
+    <link rel="apple-touch-icon" href="/public/icons/apple-touch-icon.png">
+    <link rel="canonical" href="https://builderascent.com/ai-toolbox/s-002.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Builder Ascent">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Toolbox","item":"https://builderascent.com/ai-toolbox/"},{"@type":"ListItem","position":2,"name":"Skills","item":"https://builderascent.com/ai-toolbox/skills/"},{"@type":"ListItem","position":3,"name":"Field Documentation Reviewer","item":"https://builderascent.com/ai-toolbox/s-002.html"}]}</script>
+</head>
+<body class="ft-page ai-page">
+
+    <a class="ft-skip-link" href="#ai-main">Skip to the resource</a>
+
+    <!-- Navbar (same as site pages, paths adjusted for this folder) -->
+    <nav class="navbar" id="main-navbar">
+        <div class="container navbar-container">
+            <a href="../index.html" class="logo" aria-label="Builder Ascent Home">
+                <img src="../public/logos/approved/builder-ascent-logo-header.png" alt="Builder Ascent Logo" style="max-height: 55px; width: auto; object-fit: contain;">
+            </a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation Menu" aria-expanded="false" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="nav-list">
+                <a href="../forms/index.html" class="nav-link">FIELD FORMS</a>
+                <a href="../tools/index.html" class="nav-link">FIELD TOOLS</a>
+
+                <div class="nav-item dropdown">
+                    <button class="dropdown-toggle" type="button" aria-expanded="false">
+                        LEARN <span class="chevron">&#9662;</span>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="../daily-system.html" class="dropdown-link">Daily Builder System</a>
+                        <a href="../ai-toolbox/index.html" class="dropdown-link" aria-current="page">AI Toolbox</a>
+                        <a href="../training.html" class="dropdown-link">Training</a>
+                        <a href="../blog.html" class="dropdown-link">Field Notes</a>
+                        <a href="../resources.html" class="dropdown-link">Career Resources</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <button class="dropdown-toggle" type="button" aria-expanded="false">
+                        ABOUT <span class="chevron">&#9662;</span>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="../about.html" class="dropdown-link">Mission &amp; Story</a>
+                        <a href="../contact.html" class="dropdown-link">Contact</a>
+                    </div>
+                </div>
+
+                <a href="../blueprint.html" class="btn btn-primary nav-cta">GET THE BLUEPRINT</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="ft-hero">
+        <div class="container">
+            <span class="ft-eyebrow">AI TOOLBOX · SKILL</span>
+            <h1 class="ft-title ai-title">Field Documentation Reviewer</h1>
+            <p class="ft-lede">An installable Agent Skill that reviews a daily report, JHA or pre-task plan, or inspection note for completeness and clarity. It lists missing items, unclear statements and questions, and flags incidents, near misses and failed inspections for your company process. It never fills in facts.</p>
+        </div>
+    </header>
+
+    <main id="ai-main" class="ft-main" tabindex="-1">
+        <div class="container ft-container ai-detail">
+                <nav class="ft-breadcrumb" aria-label="Breadcrumb"><a href="index.html">AI Toolbox</a> <span aria-hidden="true">/</span> <a href="skills/index.html">Skills</a> <span aria-hidden="true">/</span> <span aria-current="page">Field Documentation Reviewer</span></nav>
+                <dl class="ai-meta">
+                    <div><dt>Type</dt><dd>Skill</dd></div>
+                    <div><dt>ID</dt><dd>S-002</dd></div>
+                    <div><dt>Version</dt><dd>1.1.1</dd></div>
+                    <div><dt>Last reviewed</dt><dd><time datetime="2026-12-22">Dec 22, 2026</time></dd></div>
+                    <div><dt>Level</dt><dd>Beginner</dd></div>
+                </dl>
+                <nav class="ft-jump" aria-label="Jump to"><a href="#ai-download">Go to the download</a> <a href="#ai-verify">Go to the checks</a></nav>
+                <aside class="ft-warning ai-before" aria-labelledby="ai-before-title">
+                    <h2 id="ai-before-title">Before you use this</h2>
+                    <p>AI output does not replace your contract documents, your company&#39;s safety program and reporting procedures, site safety requirements, licensed professional judgment, code officials or inspectors, or anyone&#39;s contractual authority. A clean review does not mean the work, plan or document is correct, safe or compliant. You sign and own the document, so verify every fact against what actually happened. Do not paste confidential owner or client information, contract documents, or workers&#39; personal information into any AI tool your company has not approved for that use.</p>
+                </aside>
+                <section class="ai-sec" id="ai-who" aria-labelledby="ai-who-title">
+                    <h2 class="ft-hub-h2" id="ai-who-title">What it does and who it&#39;s for</h2>
+                    <p>For: Foreman, Superintendent, Field Engineer, Project Engineer. Areas: Documentation, Quality, Safety. Level: Beginner.</p>
+                </section>
+                <section class="ai-sec" id="ai-need" aria-labelledby="ai-need-title">
+                    <h2 class="ft-hub-h2" id="ai-need-title">What you need</h2>
+                    <ul class="ai-inputs">
+                        <li><p class="ai-input-name"><strong>The document to review</strong> <span class="ft-unit">required</span></p><p class="ai-input-hint">Paste or upload one daily report, JHA or pre-task plan, or inspection note that you or your crew wrote.</p></li>
+                        <li><p class="ai-input-name"><strong>Document type</strong> <span class="ft-unit">optional</span></p><p class="ai-input-hint">Say whether it is a daily report, a JHA/pre-task plan or an inspection note. The skill asks if it cannot tell.</p></li>
+                        <li><p class="ai-input-name"><strong>Your company&#39;s required fields</strong> <span class="ft-unit">optional</span></p><p class="ai-input-hint">If your company or contract form has required fields, list them so the review checks those too.</p></li>
+                    </ul>
+                </section>
+                <section class="ai-sec" id="ai-how" aria-labelledby="ai-how-title">
+                    <h2 class="ft-hub-h2" id="ai-how-title">How to use it</h2>
+                    <ol><li>Install the skill on your platform (see install steps), or paste the instructions into your tool&#39;s project instructions.</li><li>Remove confidential owner or client details and workers&#39; personal information from the document unless your company has approved this AI tool for that information.</li><li>Paste the document and ask for a completeness review, for example: &#39;Review this daily report for anything missing or unclear.&#39; Add your company&#39;s required fields if you have them.</li><li>Read the review: missing items, unclear statements, internal conflicts, questions and flagged items.</li><li>Fix your document yourself using what actually happened. Answer every question from your own knowledge, not from the AI.</li><li>Take every flagged item through your company&#39;s incident, near-miss, inspection, delay or change process, then sign and submit the document through your normal system.</li></ol>
+                </section>
+                <section class="ai-sec" id="ai-download" aria-labelledby="ai-download-title">
+                    <h2 class="ft-hub-h2" id="ai-download-title">Get the skill</h2>
+                    <h3 class="ai-h3">What this skill does and doesn't do</h3>
+                    <p>Completeness and clarity review of three document types written by the user: daily reports, JHAs or pre-task plans, and inspection notes. Outputs missing items, unclear statements, internal conflicts, questions for the author and items flagged for the company process. Out of scope: writing or supplying facts, judging legal, contractual, code or safety compliance, deciding whether an event is recordable or reportable, prescribing hazard controls, and reviewing other document types.</p>
+                    <div class="ai-platforms"><p class="ai-platforms-title">Works with</p><ul><li><strong>Installable — steps from the platform&#39;s official help; not yet tested by Builder Ascent:</strong> Claude (claude.ai web and desktop app), Claude Code</li><li><strong>Reusable instructions:</strong> Other AI chat assistants (project or custom instructions)</li><li>Not yet tested on a specific AI tool. Results vary between tools and versions.</li></ul></div>
+                    <p class="ft-help">Best set up on a laptop.</p>
+                    <div class="ai-download">
+                        <a class="ft-btn ft-btn--primary ai-copy-btn ai-dl-btn" href="../public/downloads/ai-toolbox/s-002-field-documentation-reviewer-v1.1.1.zip" download>Download skill package (.zip, 9.1 KB)</a>
+                        <p class="ft-help">File: s-002-field-documentation-reviewer-v1.1.1.zip · 9,335 bytes</p>
+                        <p class="ai-hash-line"><strong>SHA-256:</strong> <code class="ai-hash">f565ebb561c141450a82d50ace3bbcc2880e4457ccffdc1db2a97f2900ef86ea</code></p>
+                        <details class="ai-details"><summary>How to check the file</summary><p>Windows (PowerShell): <code>Get-FileHash .\s-002-field-documentation-reviewer-v1.1.1.zip -Algorithm SHA256</code></p><p>Mac: <code>shasum -a 256 s-002-field-documentation-reviewer-v1.1.1.zip</code></p><p>The result should match the SHA-256 above. If it doesn't, don't use the file.</p></details>
+                        <p class="ft-help">License: Free to use and adapt for your own work. Redistribution, resale, and commercial repackaging of Builder Ascent resources are not permitted without written permission.</p>
+                    </div>
+                    <h3 class="ai-h3">What's in the package</h3>
+                    <ul><li>LICENSE.txt</li><li>SKILL.md</li><li>references/daily-report-checklist.md</li><li>references/inspection-notes-checklist.md</li><li>references/jha-checklist.md</li></ul>
+                    <details class="ai-details" open><summary>Install in Claude (claude.ai web and desktop app)</summary><ol><li>Download the skill ZIP. Do not unzip it. It contains one folder named field-documentation-reviewer with SKILL.md inside.</li><li>Turn on code execution: Settings &gt; Capabilities &gt; &#39;Code execution and file creation&#39; (called &#39;Create and edit files&#39; in the newer settings layout). On Team or Enterprise plans an owner must allow skills and code execution under Organization settings &gt; Plugins &amp; skills &gt; Policy.</li><li>Click Plugins in the sidebar (or go to claude.ai/plugins), click Add, then Upload plugin, and choose the ZIP. If your sidebar shows Customize instead, go to Customize &gt; Skills, click +, choose Create skill, then Upload a skill.</li><li>Find the skill under Your plugins (or your skills list) and make sure it is turned on.</li><li>Start a new chat, paste your daily report, JHA or inspection note, and ask Claude to review it for completeness.</li></ol></details>
+                    <details class="ai-details"><summary>Install in Claude Code</summary><ol><li>Unzip the download. You get a folder named field-documentation-reviewer.</li><li>For all your projects, copy the folder to ~/.claude/skills/ so the file sits at ~/.claude/skills/field-documentation-reviewer/SKILL.md. For one project only, copy it to that project&#39;s .claude/skills/ folder instead.</li><li>Claude Code picks up new skills automatically. If it does not show up, run /reload-skills or restart Claude Code.</li><li>Ask Claude to review a daily report, JHA or inspection note, or type /field-documentation-reviewer.</li></ol></details>
+                    <details class="ai-details"><summary>Install in Other AI chat assistants (project or custom instructions)</summary><ol><li>Unzip the download.</li><li>Paste the text of SKILL.md (everything below the --- lines) into your tool&#39;s project or custom instructions, and add the three files in references/ as project knowledge or paste them in as well.</li><li>This is a reusable-instructions setup, not an installed skill. Check that the tool follows the output format before you rely on it.</li></ol></details>
+                </section>
+                <section class="ai-sec" id="ai-back" aria-labelledby="ai-back-title">
+                    <h2 class="ft-hub-h2" id="ai-back-title">What you get back</h2>
+                    <p>A structured review under fixed headings: document reviewed, checklist used, missing items, unclear or vague statements (quoting your words), internal conflicts, numbered questions for the author, items flagged for your company process (incidents, near misses, damage, failed inspections, delays, extra work), and a one-line statement of what the review did not check. No rewritten document unless you ask, and no new facts.</p>
+                </section>
+                <section class="ai-sec" id="ai-example" aria-labelledby="ai-example-title">
+                    <h2 class="ft-hub-h2" id="ai-example-title">Example (fictional) <span class="ft-badge ft-badge--estimate">FICTIONAL</span></h2>
+                    <p class="ft-help">Illustrative, not real AI output. Names, job and events are fictional.</p>
+                    <p class="ft-help">All names, jobs and details in this example are made up.</p>
+                    <h3 class="ai-h3">What was typed in</h3>
+                    <pre class="ai-pre">Daily 5/2. Job 2207 (Elm St Garage - fictional). Framing crew on L3. Some delay on the pump. Inspector came by for underground, looked good. Worker tweaked his back lifting a header, sat out rest of day. Tomorrow keep going.</pre>
+                    <h3 class="ai-h3">What came back (excerpt)</h3>
+                    <pre class="ai-pre">DOCUMENT REVIEWED: Daily report, 5/2, Job 2207.
+CHECKLIST USED: General daily report checklist (no company fields provided).
+MISSING ITEMS:
+1. Weather and any weather impact.
+2. Shift hours.
+3. Headcount and hours for the framing crew; other trades on site.
+4. Inspector&#39;s agency or firm and the recorded result.
+UNCLEAR OR VAGUE STATEMENTS:
+1. &quot;Some delay on the pump&quot; - how long, which activity, any effect on crew hours?
+2. &quot;looked good&quot; - was the underground inspection passed, partial, or verbal only? Was a card signed?
+3. &quot;keep going&quot; - what work and where tomorrow?
+QUESTIONS FOR THE AUTHOR:
+1. Was the back injury reported through your company&#39;s injury process, and is that noted?
+...
+FLAGGED FOR YOUR COMPANY PROCESS:
+- &quot;Worker tweaked his back lifting a header, sat out rest of day&quot; - Handle through your company&#39;s reporting process.
+- &quot;Some delay on the pump&quot; - Handle through your company&#39;s reporting process.
+- &quot;Inspector came by for underground, looked good&quot; (result not recorded) - Handle through your company&#39;s reporting process.
+WHAT THIS REVIEW DID NOT CHECK: Completeness and clarity only. Not checked for legal, contractual, code, or safety compliance, and not checked against what actually happened on site.</pre>
+                </section>
+                <section class="ai-sec" id="ai-verify" aria-labelledby="ai-verify-title">
+                    <h2 class="ft-hub-h2" id="ai-verify-title">Check before you rely on it</h2>
+                    <p class="ft-help">Tick each one as you check it. Nothing is saved.</p>
+                    <ul class="ft-checklist">
+                        <li><label><input type="checkbox" id="ai-chk-1"> <span>Compare the review to your document. If it calls something missing that is actually there, ignore that item.</span></label></li>
+                        <li><label><input type="checkbox" id="ai-chk-2"> <span>Delete any fact the AI put in its output that you did not write: names, numbers, times, results or causes.</span></label></li>
+                        <li><label><input type="checkbox" id="ai-chk-3"> <span>Answer every question from what actually happened on site. Do not copy an AI suggestion into the record.</span></label></li>
+                        <li><label><input type="checkbox" id="ai-chk-4"> <span>Take every flagged item through your company&#39;s incident, near-miss, inspection, delay or change process. The review does not file anything or meet any notice deadline.</span></label></li>
+                        <li><label><input type="checkbox" id="ai-chk-5"> <span>Check the document against your company&#39;s and contract&#39;s required format. The built-in checklists are a general baseline, not your company&#39;s form.</span></label></li>
+                    </ul>
+                </section>
+                <section class="ai-sec" id="ai-limits" aria-labelledby="ai-limits-title">
+                    <h2 class="ft-hub-h2" id="ai-limits-title">Limitations</h2>
+                    <ul class="ft-hub-points"><li>It only sees what you paste. It cannot tell whether your document matches what actually happened on site.</li><li>The checklists are a general baseline. They are not your company&#39;s form, your contract&#39;s requirements or any regulation, and they may miss fields your company requires.</li><li>It does not judge whether a JHA&#39;s controls are adequate, whether work passed inspection, or whether an event is recordable, reportable, a delay or a claim. It may over-flag or, rarely, miss an item.</li><li>AI tools can still add or change details even when told not to. Read the output critically.</li><li>Not yet tested on any platform. Results may vary between AI tools, models and versions.</li></ul>
+                </section>
+                <section class="ai-sec" id="ai-resp" aria-labelledby="ai-resp-title">
+                    <h2 class="ft-hub-h2" id="ai-resp-title">Your responsibilities</h2>
+                    <p class="ft-help">These stay with you, not the AI.</p>
+                    <ul class="ft-hub-points"><li>The author owns and signs the document and is responsible for every fact in it.</li><li>Your supervisor, competent person or safety professional, as your company&#39;s safety program assigns, decides whether hazard controls are adequate and whether work can proceed.</li><li>The user decides how to handle each flagged item and starts the company incident, near-miss, inspection, delay or change process within any required deadlines.</li><li>The user decides what information may be entered into the AI tool, following company policy.</li></ul>
+                </section>
+                <section class="ai-sec" id="ai-works" aria-labelledby="ai-works-title">
+                    <h2 class="ft-hub-h2" id="ai-works-title">Works with</h2>
+                    <div class="ai-pairs"><a class="ft-btn ft-btn--ghost ai-pair" href="../forms/daily-report/index.html">Open the Daily Report / Foreman Log</a> <a class="ft-btn ft-btn--ghost ai-pair" href="../forms/safety-planning/index.html">Open the Safety Planning: Pre-Task Plan, JHA / JSA and Toolbox Talk</a> <a class="ft-btn ft-btn--ghost ai-pair" href="../forms/incidents/index.html">Open the Incident and Near Miss Reports</a></div>
+                </section>
+                <section class="ai-sec" id="ai-related" aria-labelledby="ai-related-title">
+                    <h2 class="ft-hub-h2" id="ai-related-title">Related resources</h2>
+                    <ul class="ai-results ai-results--related">
+                        <li>
+                            <article class="ai-card" aria-labelledby="card-p-001-rel">
+                              <p class="ai-card-head"><span class="ai-type ai-type--prompt">Prompt</span> <span class="ai-id">P-001</span></p>
+                              <h3 class="ai-card-title" id="card-p-001-rel"><a href="p-001.html">Construction Daily Report Assistant</a></h3>
+                              <p class="ai-card-sum">Paste your rough end-of-shift notes and get a clean, factual daily report organized like the Builder Ascent Daily Report form, including safety meeting, incidents, near misses, weather impact and quality, plus questions for anything missing.</p>
+                            </article>
+                        </li>
+                        <li>
+                            <article class="ai-card" aria-labelledby="card-s-003-rel">
+                              <p class="ai-card-head"><span class="ai-type ai-type--skill">Skill</span> <span class="ai-id">S-003</span></p>
+                              <h3 class="ai-card-title" id="card-s-003-rel"><a href="s-003.html">Construction Meeting Minutes Builder</a></h3>
+                              <p class="ai-card-sum">An installable Agent Skill that turns rough notes from OAC, coordination or foremen meetings into structured minutes and an action log: attendees, decisions, open items, action items with owner and due date, and carried-over items. Anything uncertain is marked Confirm.</p>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+                <section class="ai-sec" id="ai-history" aria-labelledby="ai-history-title">
+                    <h2 class="ft-hub-h2" id="ai-history-title">Version history</h2>
+                    <details class="ai-details"><summary>Version history</summary><ul class="ai-history"><li><strong>1.1.1</strong> · <time datetime="2026-12-22">Dec 22, 2026</time> — Usage terms finalized, and a LICENSE.txt file with those terms is now included in the skill folder. The skill instructions are unchanged. Not yet installed or tested on any AI platform.</li><li><strong>1.1.0</strong> · <time datetime="2026-12-22">Dec 22, 2026</time> — All three checklists now say they are completeness prompts, not safety, code, inspection or contract requirements. Clarified that your company&#39;s safety program decides who judges whether hazard controls are adequate. The skill&#39;s built-in example now shows an injury being flagged, and JSA is spelled out. Not yet installed or tested on any AI platform.</li><li><strong>1.0.0</strong> · <time datetime="2026-12-22">Dec 22, 2026</time> — First version: skill instructions plus daily report, JHA and inspection notes checklists. Skill format checked against the Agent Skills specification, and install steps checked against Claude&#39;s published help pages. Not yet installed or tested on any AI platform.</li></ul></details>
+                    <p class="ft-help">License: Free to use and adapt for your own work. Redistribution, resale, and commercial repackaging of Builder Ascent resources are not permitted without written permission.</p>
+                </section>
+                <p class="ai-feedback ft-help">Used this on a real job? <a class="ai-inline-link" href="../contact.html">Tell us what worked and what to fix</a>.</p>
+                <nav class="ai-back" aria-label="More AI Toolbox resources"><a class="ft-link-btn" href="skills/index.html">Back to all skills</a> <a class="ft-link-btn" href="index.html">Browse the whole AI Toolbox</a></nav>
+
+            <p class="ft-disclaimer">Builder Ascent AI Toolbox resources are drafting and checking aids. AI tools can be wrong, leave things out, or change details. You are responsible for verifying anything you use against your project documents, contract, company procedures and site safety requirements. Not legal, engineering or safety advice.</p>
+        </div>
+    </main>
+
+    <!-- Footer (same as site pages, paths adjusted for this folder) -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-col footer-col-brand">
+                    <a href="../index.html" class="footer-logo" aria-label="Builder Ascent Home">
+                        <img src="../public/logos/approved/builder-ascent-logo-footer.png" alt="Builder Ascent Logo" style="max-height: 48px; width: auto; object-fit: contain;">
+                    </a>
+                    <p class="footer-tagline">BUILT TO RISE</p>
+                    <p class="footer-mission">
+                        Practical training, field systems, and leadership development for commercial construction. Better People. Better Leadership. Better Projects. Building a Better Industry.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">FIELD WORK</h4>
+                    <ul class="footer-nav">
+                        <li><a href="../forms/index.html">Interactive Field Forms</a></li>
+                        <li><a href="../tools/index.html">Field Tools</a></li>
+                        <li><a href="../daily-system.html">Daily Builder System</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">LEARN</h4>
+                    <ul class="footer-nav">
+                        <li><a href="../ai-toolbox/index.html" aria-current="page">AI Toolbox</a></li>
+                        <li><a href="../training.html">Training</a></li>
+                        <li><a href="../blog.html">Field Notes</a></li>
+                        <li><a href="../resources.html">Career Resources</a></li>
+                        <li><a href="../blueprint.html">Field Blueprint</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">COMPANY</h4>
+                    <ul class="footer-nav">
+                        <li><a href="../about.html">Mission &amp; Story</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 Builder Ascent. All rights reserved.</p>
+                <p class="footer-motto">Built for commercial construction.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Site navigation script (same as other pages) -->
+    <script>
+        (function() {
+            const menuToggle = document.getElementById('mobile-menu');
+            const navLinks = document.getElementById('nav-list');
+
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', function() {
+                    const isActive = menuToggle.classList.toggle('active');
+                    navLinks.classList.toggle('active');
+                    menuToggle.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+                    document.body.style.overflow = isActive ? 'hidden' : '';
+                });
+
+                const dropdowns = navLinks.querySelectorAll('.nav-item.dropdown');
+                dropdowns.forEach(function(dropdown) {
+                    const toggle = dropdown.querySelector('.dropdown-toggle');
+                    if (toggle) {
+                        toggle.addEventListener('click', function(e) {
+                            if (window.innerWidth <= 991) {
+                                e.preventDefault();
+                                e.stopPropagation();
+                                const wasActive = dropdown.classList.contains('active');
+                                dropdowns.forEach(function(d) {
+                                    if (d !== dropdown) {
+                                        d.classList.remove('active');
+                                        const otherToggle = d.querySelector('.dropdown-toggle');
+                                        if (otherToggle) otherToggle.setAttribute('aria-expanded', 'false');
+                                    }
+                                });
+                                dropdown.classList.toggle('active', !wasActive);
+                                toggle.setAttribute('aria-expanded', wasActive ? 'false' : 'true');
+                            }
+                        });
+                    }
+                });
+
+                navLinks.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', function() {
+                        menuToggle.classList.remove('active');
+                        navLinks.classList.remove('active');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                        dropdowns.forEach(function(d) {
+                            d.classList.remove('active');
+                            const toggle = d.querySelector('.dropdown-toggle');
+                            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+                        });
+                    });
+                });
+            }
+        })();
+    </script>
+    <script src="../assets/js/ai-toolbox.js?v=1"></script>
+    <script>if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); }); }</script>
+</body>
+</html>

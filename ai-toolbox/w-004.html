@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Look-Ahead and Constraint Removal – AI Workflow | Builder Ascent</title>
+    <meta name="description" content="A weekly routine for keeping the 3-week look-ahead honest: update it, have AI check it for missing constraints and predecessors, build a constraint list with…">
+
+    <link rel="stylesheet" href="../assets/css/style.css?v=2">
+    <link rel="stylesheet" href="../assets/css/field-tools.css?v=4">
+    <link rel="stylesheet" href="../assets/css/ai-toolbox.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../public/logos/approved/builder-ascent-favicon.png">
+
+    <meta property="og:title" content="Weekly Look-Ahead and Constraint Removal – AI Workflow | Builder Ascent">
+    <meta property="og:description" content="A weekly routine for keeping the 3-week look-ahead honest: update it, have AI check it for missing constraints and predecessors, build a constraint list with…">
+    <meta property="og:image" content="https://builderascent.com/public/images/hero-mountain-v2.png">
+    <meta property="og:url" content="https://builderascent.com/ai-toolbox/w-004.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#0a0e17">
+    <link rel="apple-touch-icon" href="/public/icons/apple-touch-icon.png">
+    <link rel="canonical" href="https://builderascent.com/ai-toolbox/w-004.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Builder Ascent">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Toolbox","item":"https://builderascent.com/ai-toolbox/"},{"@type":"ListItem","position":2,"name":"Workflows","item":"https://builderascent.com/ai-toolbox/workflows/"},{"@type":"ListItem","position":3,"name":"Weekly Look-Ahead and Constraint Removal","item":"https://builderascent.com/ai-toolbox/w-004.html"}]}</script>
+</head>
+<body class="ft-page ai-page">
+
+    <a class="ft-skip-link" href="#ai-main">Skip to the resource</a>
+
+    <!-- Navbar (same as site pages, paths adjusted for this folder) -->
+    <nav class="navbar" id="main-navbar">
+        <div class="container navbar-container">
+            <a href="../index.html" class="logo" aria-label="Builder Ascent Home">
+                <img src="../public/logos/approved/builder-ascent-logo-header.png" alt="Builder Ascent Logo" style="max-height: 55px; width: auto; object-fit: contain;">
+            </a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Navigation Menu" aria-expanded="false" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="nav-list">
+                <a href="../forms/index.html" class="nav-link">FIELD FORMS</a>
+                <a href="../tools/index.html" class="nav-link">FIELD TOOLS</a>
+
+                <div class="nav-item dropdown">
+                    <button class="dropdown-toggle" type="button" aria-expanded="false">
+                        LEARN <span class="chevron">&#9662;</span>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="../daily-system.html" class="dropdown-link">Daily Builder System</a>
+                        <a href="../ai-toolbox/index.html" class="dropdown-link" aria-current="page">AI Toolbox</a>
+                        <a href="../training.html" class="dropdown-link">Training</a>
+                        <a href="../blog.html" class="dropdown-link">Field Notes</a>
+                        <a href="../resources.html" class="dropdown-link">Career Resources</a>
+                    </div>
+                </div>
+
+                <div class="nav-item dropdown">
+                    <button class="dropdown-toggle" type="button" aria-expanded="false">
+                        ABOUT <span class="chevron">&#9662;</span>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="../about.html" class="dropdown-link">Mission &amp; Story</a>
+                        <a href="../contact.html" class="dropdown-link">Contact</a>
+                    </div>
+                </div>
+
+                <a href="../blueprint.html" class="btn btn-primary nav-cta">GET THE BLUEPRINT</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="ft-hero">
+        <div class="container">
+            <span class="ft-eyebrow">AI TOOLBOX · WORKFLOW</span>
+            <h1 class="ft-title ai-title">Weekly Look-Ahead and Constraint Removal</h1>
+            <p class="ft-lede">A weekly routine for keeping the 3-week look-ahead honest: update it, have AI check it for missing constraints and predecessors, build a constraint list with an owner and need-by date for each, confirm with the foremen, then roll it forward.</p>
+        </div>
+    </header>
+
+    <main id="ai-main" class="ft-main" tabindex="-1">
+        <div class="container ft-container ai-detail">
+                <nav class="ft-breadcrumb" aria-label="Breadcrumb"><a href="index.html">AI Toolbox</a> <span aria-hidden="true">/</span> <a href="workflows/index.html">Workflows</a> <span aria-hidden="true">/</span> <span aria-current="page">Weekly Look-Ahead and Constraint Removal</span></nav>
+                <dl class="ai-meta">
+                    <div><dt>Type</dt><dd>Workflow</dd></div>
+                    <div><dt>ID</dt><dd>W-004</dd></div>
+                    <div><dt>Version</dt><dd>1.0.2</dd></div>
+                    <div><dt>Last reviewed</dt><dd><time datetime="2026-12-22">Dec 22, 2026</time></dd></div>
+                    <div><dt>Level</dt><dd>Intermediate</dd></div>
+                </dl>
+                <nav class="ft-jump" aria-label="Jump to"><a href="#ai-steps">Go to the steps</a> <a href="#ai-verify">Go to the checks</a></nav>
+                <aside class="ft-warning ai-before" aria-labelledby="ai-before-title">
+                    <h2 id="ai-before-title">Before you use this</h2>
+                    <p>AI output does not replace approved construction documents, the contract schedule, contract requirements, licensed professional judgment, site safety requirements, code officials, or the contractual authority of the people who sign for the project. The look-ahead is a planning aid, not a contract schedule. You and your foremen own the plan: verify it before anyone works to it. Do not paste confidential owner or client documents, contract documents, pricing, or personal information into any AI tool your company has not approved for that use.</p>
+                </aside>
+                <section class="ai-sec" id="ai-who" aria-labelledby="ai-who-title">
+                    <h2 class="ft-hub-h2" id="ai-who-title">What it does and who it&#39;s for</h2>
+                    <p>For: Superintendent, Foreman, Project Engineer, Field Engineer, Project Manager. Areas: Planning &amp; scheduling, Field operations, Lean, Leadership. Level: Intermediate.</p>
+                </section>
+                <section class="ai-sec" id="ai-need" aria-labelledby="ai-need-title">
+                    <h2 class="ft-hub-h2" id="ai-need-title">What you need</h2>
+                    <ul class="ai-inputs">
+                        <li><p class="ai-input-name"><strong>Current 3-week look-ahead</strong> <span class="ft-unit">required</span></p><p class="ai-input-hint">Updated in the 3-Week Look-Ahead form (activities, area, trade, start, finish, crew size, responsible, open constraints). Export the spreadsheet to paste.</p></li>
+                        <li><p class="ai-input-name"><strong>Open RFIs, submittals and expected deliveries that affect the next three weeks</strong> <span class="ft-unit">required</span></p><p class="ai-input-hint">From the RFI Log and Materials Log in Project Logs, or your own lists. Numbers and need-by dates are enough.</p></li>
+                        <li><p class="ai-input-name"><strong>Foremen input</strong> <span class="ft-unit">required</span></p><p class="ai-input-hint">What each foreman says about crew availability, sequence and what they still need. Get this in person or by phone; it is not optional.</p></li>
+                        <li><p class="ai-input-name"><strong>Last week&#39;s constraint list</strong> <span class="ft-unit">optional</span></p><p class="ai-input-hint">So items not cleared last week carry forward instead of getting lost.</p></li>
+                        <li><p class="ai-input-name"><strong>Inspections and permits needed in the window</strong> <span class="ft-unit">optional</span></p><p class="ai-input-hint">What is required before the next activities can start or be covered up.</p></li>
+                    </ul>
+                </section>
+                <section class="ai-sec" id="ai-how" aria-labelledby="ai-how-title">
+                    <h2 class="ft-hub-h2" id="ai-how-title">How to use it</h2>
+                    <details class="ai-details"><summary>Quick version</summary><ol><li>Early each week, update the 3-Week Look-Ahead form: mark last week&#39;s activities done or delayed, adjust dates, and add new activities that enter the third week.</li><li>For each activity, select what is not ready yet (materials, equipment, manpower, inspection, design/RFI, submittal, permit, predecessor work, access, weather).</li><li>Export the look-ahead spreadsheet and paste it, with your open RFI, submittal and delivery lists, into P-004 Three-Week Look-Ahead Planning Review.</li><li>Treat the AI review as a list of questions, not answers. Decide yourself which of its flags are real.</li><li>Build a constraint list: one line per constraint with the activity it blocks, who will clear it, and the date it must be cleared to protect the start.</li><li>Hold a short foremen huddle. Walk the look-ahead and constraint list, confirm sequence, crew sizes and dates, and capture what each foreman commits to.</li><li>Update the look-ahead and constraint list with what the foremen confirmed, then use Roll forward one week in the form for next week.</li><li>Do not give the owner or design team any schedule date from this look-ahead until the PM or scheduler has checked it against the contract schedule.</li></ol></details>
+                </section>
+                <section class="ai-sec" id="ai-steps" aria-labelledby="ai-steps-title">
+                    <h2 class="ft-hub-h2" id="ai-steps-title">The steps</h2>
+                    <p><strong>When:</strong> Every week, before the weekly foremen coordination meeting (and before the OAC meeting if one is held that week).</p>
+                    <div class="ai-platforms"><p class="ai-platforms-title">Works with</p><ul><li><strong>Copy &amp; paste:</strong> Any general-purpose chat assistant</li><li>Not yet tested on a specific AI tool. Results vary between tools and versions.</li></ul></div>
+                    <p class="ft-help">This workflow has 2 decision gates where a person must approve before you continue.</p>
+                    <ol class="ai-steps">
+                        <li class="ai-step" id="step-1">
+                            <span class="ft-step" aria-hidden="true">1</span>
+                            <div>
+                                <p class="ai-step-action">Update the look-ahead: close completed activities, mark delays, adjust dates, add activities entering week three, and select each activity&#39;s open constraints.</p>
+                                <p class="ai-step-meta"><strong>Owner:</strong> Superintendent or field engineer</p>
+                                <p class="ai-step-meta"><strong>Uses:</strong> <a href="../forms/look-ahead/index.html">the 3-Week Look-Ahead</a></p>
+                            </div>
+                        </li>
+                        <li class="ai-step" id="step-2">
+                            <span class="ft-step" aria-hidden="true">2</span>
+                            <div>
+                                <p class="ai-step-action">Export the look-ahead spreadsheet. Remove anything your company has not approved for AI use.</p>
+                                <p class="ai-step-meta"><strong>Owner:</strong> Superintendent or field engineer</p>
+                            </div>
+                        </li>
+                        <li class="ai-step" id="step-3">
+                            <span class="ft-step" aria-hidden="true">3</span>
+                            <div>
+                                <p class="ai-step-action">Paste the look-ahead and the open RFI, submittal and delivery lists into the look-ahead review prompt. Get back questions about missing constraints, missing predecessors, overlapping trades in the same area, and durations to check.</p>
+                                <p class="ai-step-meta"><strong>Owner:</strong> Superintendent or field engineer</p>
+                                <p class="ai-step-meta"><strong>Uses:</strong> <a href="p-004.html">P-004 Three-Week Look-Ahead Planning Review</a></p>
+                            </div>
+                        </li>
+                        <li class="ai-step" id="step-4">
+                            <span class="ft-step" aria-hidden="true">4</span>
+                            <div>
+                                <p class="ai-step-action">Go through each AI question. Keep the ones that are real, discard the ones that are not, and add anything you know that the AI could not.</p>
+                                <p class="ai-step-meta"><strong>Owner:</strong> Superintendent</p>
+                            </div>
+                        </li>
+                        <li class="ai-step" id="step-5">
+                            <span class="ft-step" aria-hidden="true">5</span>
+                            <div>
+                                <p class="ai-step-action">Write the constraint list: constraint, activity it blocks, owner who will clear it, need-by date, status. Carry forward anything not cleared from last week.</p>
+                                <p class="ai-step-meta"><strong>Owner:</strong> Superintendent or field engineer</p>
+                            </div>
+                        </li>
+                        <li class="ai-step ai-step--gate" id="step-6">
+                            <span class="ft-step" aria-hidden="true">6</span>
+                            <div>
+                                <p class="ai-step-gate"><span class="ft-badge ft-badge--verify">DECISION GATE</span></p>
+                                <p class="ai-step-action">Walk the look-ahead and constraint list with the foremen. Confirm sequence, crew sizes, start dates and who is clearing each constraint.</p>
+                                <p class="ai-step-meta"><strong>Owner:</strong> Superintendent with foremen</p>
+                                <p class="ai-step-gate-note"><strong>Stop here until approved.</strong> The superintendent confirms the work sequence with the foremen. AI-suggested sequence changes are not used until the superintendent and affected foremen agree.</p>
+                            </div>
+                        </li>
+                        <li class="ai-step" id="step-7">
+                            <span class="ft-step" aria-hidden="true">7</span>
+                            <div>
+                                <p class="ai-step-action">Update the look-ahead and constraint list with what was confirmed. Log any new RFIs or delivery follow-ups that came out of the huddle.</p>
+                                <p class="ai-step-meta"><strong>Owner:</strong> Superintendent or field engineer</p>
+                                <p class="ai-step-meta"><strong>Uses:</strong> <a href="../forms/logs/index.html">the Project Logs (RFI and Materials logs)</a></p>
+                            </div>
+                        </li>
+                        <li class="ai-step ai-step--gate" id="step-8">
+                            <span class="ft-step" aria-hidden="true">8</span>
+                            <div>
+                                <p class="ai-step-gate"><span class="ft-badge ft-badge--verify">DECISION GATE</span></p>
+                                <p class="ai-step-action">Send the look-ahead and constraint list to the PM. The PM or scheduler checks it against the contract schedule before any date is shared with the owner.</p>
+                                <p class="ai-step-meta"><strong>Owner:</strong> Project manager or scheduler</p>
+                                <p class="ai-step-gate-note"><strong>Stop here until approved.</strong> No schedule commitment goes to the owner or design team without PM or scheduler review against the contract schedule.</p>
+                            </div>
+                        </li>
+                        <li class="ai-step" id="step-9">
+                            <span class="ft-step" aria-hidden="true">9</span>
+                            <div>
+                                <p class="ai-step-action">Use Roll forward one week in the look-ahead form so it is ready for next week&#39;s update.</p>
+                                <p class="ai-step-meta"><strong>Owner:</strong> Superintendent or field engineer</p>
+                                <p class="ai-step-meta"><strong>Uses:</strong> <a href="../forms/look-ahead/index.html">the 3-Week Look-Ahead</a></p>
+                            </div>
+                        </li>
+                    </ol>
+                    <button type="button" class="ft-btn ft-btn--ghost ai-print-btn" data-ai-print hidden>Print the steps</button>
+                </section>
+                <section class="ai-sec" id="ai-back" aria-labelledby="ai-back-title">
+                    <h2 class="ft-hub-h2" id="ai-back-title">What you get back</h2>
+                    <p>An updated look-ahead, a list of AI-generated questions about possible missing constraints and predecessors, and a constraint list that you and the foremen have confirmed. The AI review only raises questions; the superintendent and foremen decide the plan.</p>
+                    <h3 class="ai-h3">You'll have</h3>
+                    <ul><li>Updated 3-week look-ahead (PDF or spreadsheet export)</li><li>Constraint list with owner and need-by date for each constraint</li><li>Foremen-confirmed sequence and crew plan for the next three weeks</li><li>New RFI or delivery follow-up entries where needed</li></ul>
+                    <p><strong>Done when:</strong> Complete for the week when the foremen have confirmed the look-ahead, every open constraint has an owner and need-by date, the PM has the updated look-ahead, and the form has been rolled forward.</p>
+                </section>
+                <section class="ai-sec" id="ai-example" aria-labelledby="ai-example-title">
+                    <h2 class="ft-hub-h2" id="ai-example-title">Example (fictional) <span class="ft-badge ft-badge--estimate">FICTIONAL</span></h2>
+                    <p class="ft-help">Illustrative, not real AI output. Shows step 3 only, in the look-ahead review prompt&#39;s output format. The superintendent writes the constraint list in step 5. The job and every detail are fictional.</p>
+                    <p class="ft-help">All names, jobs and details in this example are made up.</p>
+                    <h3 class="ai-h3">What was typed in</h3>
+                    <pre class="ai-pre">Fictional job: Quarry Bend Office Building (fictional), Job 3150, week 1 starts Monday 6/2. A012 Frame level 2 walls grids A-D, framing, 6/2-6/6, crew 6, constraints: none. A013 Overhead MEP rough level 2, plumbing/electrical/HVAC, 6/4-6/13, constraints: none. A014 Above-ceiling inspection level 2, 6/16. A015 Hang drywall ceilings (hard lid) level 2, 6/16-6/20, constraints: Materials. Open: RFI-022 duct routing at corridor 2A, needed 6/6. Drywall delivery not yet scheduled.</pre>
+                    <h3 class="ai-h3">What came back (excerpt)</h3>
+                    <pre class="ai-pre">1. QUICK SUMMARY
+4 activities reviewed. Possible constraint: 3. Predecessor: 1. Duration or crew load: 1. Data gap: 1.
+
+2. FINDINGS BY ACTIVITY
+A013 Overhead MEP rough L2 | Starts 6/4 while A012 framing runs to 6/6 on the same level | Predecessor; Constraint (Access / space) | Which level 2 areas will be framed by 6/4 so overhead rough can start there? | Framing; plumbing/electrical/HVAC
+A013 Overhead MEP rough L2 | RFI-022 duct routing at corridor 2A (needed 6/6) is not listed as a constraint | Constraint (Design / RFI) | Does the HVAC work at corridor 2A depend on the RFI-022 answer? | HVAC
+A014 Above-ceiling inspection L2 | No responsible person listed; same day hard-lid ceilings start | Data gap; Duration or crew load | Who is requesting the inspection, and can hard-lid ceilings start in an area before it passes there? | You decide
+A015 Hang drywall ceilings (hard lid) L2 | Materials listed; delivery not scheduled | Constraint (Materials) | What is the latest drywall delivery date that protects the 6/16 start? | You decide
+
+3. QUESTIONS FOR THE CREWS AND TRADES
+Framing: Which level 2 areas will be framed by 6/4?
+Plumbing / electrical / HVAC: Can overhead rough start in the areas framing finishes first? HVAC: Does corridor 2A wait on the RFI-022 answer?
+
+4. QUESTIONS FOR YOU
+1. Who is responsible for requesting the above-ceiling inspection?
+2. Which crew is hanging the hard-lid ceilings, and what crew size?
+3. Who is scheduling the drywall delivery?</pre>
+                </section>
+                <section class="ai-sec" id="ai-verify" aria-labelledby="ai-verify-title">
+                    <h2 class="ft-hub-h2" id="ai-verify-title">Check before you rely on it</h2>
+                    <p class="ft-help">Tick each one as you check it. Nothing is saved.</p>
+                    <ul class="ft-checklist">
+                        <li><label><input type="checkbox" id="ai-chk-1"> <span>Check that every activity, date and crew size in the AI review matches your look-ahead. Correct anything it changed.</span></label></li>
+                        <li><label><input type="checkbox" id="ai-chk-2"> <span>Confirm every constraint on the final list has a named owner and a need-by date set by a person, not left as the AI&#39;s guess.</span></label></li>
+                        <li><label><input type="checkbox" id="ai-chk-3"> <span>Walk the sequence with the foremen who will do the work. Their confirmation, not the AI review, sets the plan.</span></label></li>
+                        <li><label><input type="checkbox" id="ai-chk-4"> <span>Before sharing any date outside the field team, have the PM or scheduler check it against the contract schedule.</span></label></li>
+                        <li><label><input type="checkbox" id="ai-chk-5"> <span>Check that inspections, permits and hold points required by your project are on the look-ahead. The AI does not know your project&#39;s inspection requirements.</span></label></li>
+                    </ul>
+                </section>
+                <section class="ai-sec" id="ai-limits" aria-labelledby="ai-limits-title">
+                    <h2 class="ft-hub-h2" id="ai-limits-title">Limitations</h2>
+                    <ul class="ft-hub-points"><li>The AI only sees what you paste. It cannot see the site, the drawings, the contract schedule, or what the crews actually have available.</li><li>It can miss real constraints and flag ones that do not matter. Its sequence and duration comments are questions, not scheduling analysis.</li><li>This is not CPM scheduling and does not update or replace the contract schedule.</li><li>It does not know your project&#39;s inspection, permit, or safety requirements, and it does not make safety or competent-person decisions.</li><li>This workflow has not yet been tested end to end on any AI platform. Results vary between tools and versions.</li></ul>
+                </section>
+                <section class="ai-sec" id="ai-resp" aria-labelledby="ai-resp-title">
+                    <h2 class="ft-hub-h2" id="ai-resp-title">Your responsibilities</h2>
+                    <p class="ft-help">These stay with you, not the AI.</p>
+                    <ul class="ft-hub-points"><li>The superintendent decides the work sequence and confirms it with the foremen.</li><li>Each constraint owner is responsible for clearing their constraint by the need-by date.</li><li>The PM or scheduler approves any schedule date before it is shared with the owner or design team.</li><li>Foremen are responsible for telling the superintendent what their crews can actually do in the window.</li></ul>
+                </section>
+                <section class="ai-sec" id="ai-works" aria-labelledby="ai-works-title">
+                    <h2 class="ft-hub-h2" id="ai-works-title">Works with</h2>
+                    <div class="ai-pairs"><a class="ft-btn ft-btn--ghost ai-pair" href="../forms/look-ahead/index.html">Open the 3-Week Look-Ahead</a> <a class="ft-btn ft-btn--ghost ai-pair" href="../forms/logs/index.html">Open the Project Logs (RFI and Materials logs)</a></div>
+                </section>
+                <section class="ai-sec" id="ai-related" aria-labelledby="ai-related-title">
+                    <h2 class="ft-hub-h2" id="ai-related-title">Related resources</h2>
+                    <ul class="ai-results ai-results--related">
+                        <li>
+                            <article class="ai-card" aria-labelledby="card-p-004-rel">
+                              <p class="ai-card-head"><span class="ai-type ai-type--prompt">Prompt</span> <span class="ai-id">P-004</span></p>
+                              <h3 class="ai-card-title" id="card-p-004-rel"><a href="p-004.html">Three-Week Look-Ahead Planning Review</a></h3>
+                              <p class="ai-card-sum">Paste your three-week look-ahead and get a second set of eyes on it: possible unlisted constraints, missing predecessors, durations and crew loads to check, and data gaps, turned into questions to ask your crews and trades before the plan is set.</p>
+                            </article>
+                        </li>
+                        <li>
+                            <article class="ai-card" aria-labelledby="card-w-001-rel">
+                              <p class="ai-card-head"><span class="ai-type ai-type--workflow">Workflow</span> <span class="ai-id">W-001</span></p>
+                              <h3 class="ai-card-title" id="card-w-001-rel"><a href="w-001.html">Weekly OAC Meeting Preparation &amp; Follow-Up</a></h3>
+                              <p class="ai-card-sum">A repeatable weekly routine for the owner-architect-contractor (OAC) meeting: gather the open items, draft the agenda, capture notes, then turn them into reviewed minutes, an action log and follow-up emails. People review and approve everything before it goes out.</p>
+                            </article>
+                        </li>
+                        <li>
+                            <article class="ai-card" aria-labelledby="card-p-002-rel">
+                              <p class="ai-card-head"><span class="ai-type ai-type--prompt">Prompt</span> <span class="ai-id">P-002</span></p>
+                              <h3 class="ai-card-title" id="card-p-002-rel"><a href="p-002.html">RFI Review &amp; Coordination Impacts</a></h3>
+                              <p class="ai-card-sum">Paste a draft RFI and get a check of whether it asks one clear question with references, location and a need-by date, a cleaned-up version using only your facts, and a list of possible schedule, cost and trade impacts to confirm before you send it.</p>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+                <section class="ai-sec" id="ai-history" aria-labelledby="ai-history-title">
+                    <h2 class="ft-hub-h2" id="ai-history-title">Version history</h2>
+                    <details class="ai-details"><summary>Version history</summary><ul class="ai-history"><li><strong>1.0.2</strong> · <time datetime="2026-12-22">Dec 22, 2026</time> — Usage terms finalized. The workflow steps are unchanged. Not yet tested end to end on any AI platform.</li><li><strong>1.0.1</strong> · <time datetime="2026-12-22">Dec 22, 2026</time> — Example rewritten in the look-ahead review prompt&#39;s actual output format. It no longer shows the AI drafting the constraint list or assigning owners; the superintendent does that in step 5. The above-ceiling inspection now holds hard-lid ceilings, and the fictional job was renamed. Not yet tested end to end on any AI platform.</li><li><strong>1.0.0</strong> · <time datetime="2026-12-22">Dec 22, 2026</time> — First version. Not yet tested end to end on any AI platform.</li></ul></details>
+                    <p class="ft-help">License: Free to use and adapt for your own work. Redistribution, resale, and commercial repackaging of Builder Ascent resources are not permitted without written permission.</p>
+                </section>
+                <p class="ai-feedback ft-help">Used this on a real job? <a class="ai-inline-link" href="../contact.html">Tell us what worked and what to fix</a>.</p>
+                <nav class="ai-back" aria-label="More AI Toolbox resources"><a class="ft-link-btn" href="workflows/index.html">Back to all workflows</a> <a class="ft-link-btn" href="index.html">Browse the whole AI Toolbox</a></nav>
+
+            <p class="ft-disclaimer">Builder Ascent AI Toolbox resources are drafting and checking aids. AI tools can be wrong, leave things out, or change details. You are responsible for verifying anything you use against your project documents, contract, company procedures and site safety requirements. Not legal, engineering or safety advice.</p>
+        </div>
+    </main>
+
+    <!-- Footer (same as site pages, paths adjusted for this folder) -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-col footer-col-brand">
+                    <a href="../index.html" class="footer-logo" aria-label="Builder Ascent Home">
+                        <img src="../public/logos/approved/builder-ascent-logo-footer.png" alt="Builder Ascent Logo" style="max-height: 48px; width: auto; object-fit: contain;">
+                    </a>
+                    <p class="footer-tagline">BUILT TO RISE</p>
+                    <p class="footer-mission">
+                        Practical training, field systems, and leadership development for commercial construction. Better People. Better Leadership. Better Projects. Building a Better Industry.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">FIELD WORK</h4>
+                    <ul class="footer-nav">
+                        <li><a href="../forms/index.html">Interactive Field Forms</a></li>
+                        <li><a href="../tools/index.html">Field Tools</a></li>
+                        <li><a href="../daily-system.html">Daily Builder System</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">LEARN</h4>
+                    <ul class="footer-nav">
+                        <li><a href="../ai-toolbox/index.html" aria-current="page">AI Toolbox</a></li>
+                        <li><a href="../training.html">Training</a></li>
+                        <li><a href="../blog.html">Field Notes</a></li>
+                        <li><a href="../resources.html">Career Resources</a></li>
+                        <li><a href="../blueprint.html">Field Blueprint</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">COMPANY</h4>
+                    <ul class="footer-nav">
+                        <li><a href="../about.html">Mission &amp; Story</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 Builder Ascent. All rights reserved.</p>
+                <p class="footer-motto">Built for commercial construction.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Site navigation script (same as other pages) -->
+    <script>
+        (function() {
+            const menuToggle = document.getElementById('mobile-menu');
+            const navLinks = document.getElementById('nav-list');
+
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', function() {
+                    const isActive = menuToggle.classList.toggle('active');
+                    navLinks.classList.toggle('active');
+                    menuToggle.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+                    document.body.style.overflow = isActive ? 'hidden' : '';
+                });
+
+                const dropdowns = navLinks.querySelectorAll('.nav-item.dropdown');
+                dropdowns.forEach(function(dropdown) {
+                    const toggle = dropdown.querySelector('.dropdown-toggle');
+                    if (toggle) {
+                        toggle.addEventListener('click', function(e) {
+                            if (window.innerWidth <= 991) {
+                                e.preventDefault();
+                                e.stopPropagation();
+                                const wasActive = dropdown.classList.contains('active');
+                                dropdowns.forEach(function(d) {
+                                    if (d !== dropdown) {
+                                        d.classList.remove('active');
+                                        const otherToggle = d.querySelector('.dropdown-toggle');
+                                        if (otherToggle) otherToggle.setAttribute('aria-expanded', 'false');
+                                    }
+                                });
+                                dropdown.classList.toggle('active', !wasActive);
+                                toggle.setAttribute('aria-expanded', wasActive ? 'false' : 'true');
+                            }
+                        });
+                    }
+                });
+
+                navLinks.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', function() {
+                        menuToggle.classList.remove('active');
+                        navLinks.classList.remove('active');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                        document.body.style.overflow = '';
+                        dropdowns.forEach(function(d) {
+                            d.classList.remove('active');
+                            const toggle = d.querySelector('.dropdown-toggle');
+                            if (toggle) toggle.setAttribute('aria-expanded', 'false');
+                        });
+                    });
+                });
+            }
+        })();
+    </script>
+    <script src="../assets/js/ai-toolbox.js?v=1"></script>
+    <script>if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); }); }</script>
+</body>
+</html>
