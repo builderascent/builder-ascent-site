@@ -180,8 +180,8 @@
         .bp-q-opts input { position: absolute; opacity: 0; width: 1px; height: 1px; }
         .bp-q-opts span { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px; border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; font-weight: 700; font-size: 0.95rem; color: rgba(255,255,255,0.85); text-align: center; }
         .bp-q-opts input:checked + span { background-color: var(--copper); border-color: var(--copper); color: var(--on-copper); }
-        .bp-q-opts input[value="n"]:checked + span { background-color: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.5); }
-        .bp-q-opts input:focus-visible + span { box-shadow: 0 0 0 3px rgba(196,110,61,0.45); }
+        .bp-q-opts input[value="n"]:checked + span { background-color: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.5); color: var(--text-light); }
+        .bp-q-opts input:focus-visible + span { outline: 3px solid var(--copper-hover); outline-offset: 2px; }
         .bp-result { margin-top: 22px; padding: 20px 22px; border-radius: 8px; background-color: rgba(196,110,61,0.08); border: 1px solid rgba(196,110,61,0.45); }
         .bp-result h3 { margin: 16px 0 10px; }
         .bp-result-score, .bp-result-progress { margin: 0; font-size: 1.15rem; color: #fff; }

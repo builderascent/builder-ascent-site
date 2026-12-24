@@ -11,7 +11,7 @@
  * (new page, new ?v= number on a form/tool asset). Old saved copies are deleted on activate.
  * Records people fill in live in IndexedDB/localStorage and are never touched by this file.
  */
-var VERSION = '2026-12-23-m17-1';
+var VERSION = '2026-12-24-d1-2';
 var PRECACHE_NAME = 'ba-precache-' + VERSION;
 var RUNTIME_NAME = 'ba-runtime-' + VERSION;
 var FONT_NAME = 'ba-fonts';
