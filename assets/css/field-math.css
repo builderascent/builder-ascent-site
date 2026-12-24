@@ -55,7 +55,7 @@
 .fm-cross-link:hover, .fm-cross-link:focus-visible { border-color: var(--copper); }
 .fm-cross-link strong { display: block; color: var(--copper-hover); font-family: var(--font-heading); font-size: 0.95rem; letter-spacing: 0.02em; }
 .fm-cross-link span { display: block; font-size: 0.86rem; color: var(--silver-muted); margin-top: 4px; }
-.fm-cross-link[aria-current="page"] { border-color: var(--copper); opacity: 0.75; }
+.fm-cross-link[aria-current="page"] { border-color: var(--copper); }
 
 @media print {
     .navbar, .footer, .ft-actions, .fm-cross, .ft-skip-link { display: none !important; }

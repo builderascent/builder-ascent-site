@@ -38,6 +38,9 @@
 
     /* Text and icons on copper / copper-hover fills (dark label passes WCAG AA) */
     --on-copper: var(--surface-1);
+
+    /* Small copper text on copper-tinted chips (same value as Field Tools --ft-user) */
+    --copper-light: #e8955f;
 }
 
 html, body {
@@ -3100,7 +3103,7 @@ body {
     display: inline-block;
     font-size: 0.76rem;
     font-weight: 800;
-    color: var(--copper);
+    color: var(--copper-hover);
     background: var(--copper-subtle);
     border: 1px solid var(--copper-border);
     padding: 4px 12px;
@@ -3288,13 +3291,13 @@ body {
 @media (min-width: 992px) {
     .start-card:not(:last-child)::after {
         content: "→";
+        content: "→" / "";
         position: absolute;
         right: -17px;
         top: 48px;
         font-size: 1.4rem;
         font-weight: 900;
         color: var(--copper);
-        opacity: 0.75;
         z-index: 3;
         pointer-events: none;
     }
@@ -3359,7 +3362,7 @@ body {
     display: inline-block;
     font-size: 0.7rem;
     font-weight: 800;
-    color: var(--copper);
+    color: var(--copper-light);
     background: var(--copper-subtle);
     border: 1px solid var(--copper-border);
     padding: 4px 10px;
@@ -3412,7 +3415,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    color: var(--copper);
+    color: var(--copper-hover);
     font-weight: 700;
     font-size: 0.88rem;
     text-decoration: none;
@@ -3490,6 +3493,7 @@ body {
 @media (min-width: 992px) {
     .framework-step:not(:last-child)::after {
         content: "→";
+        content: "→" / "";
         position: absolute;
         right: -13px;
         top: 50%;
@@ -3497,7 +3501,6 @@ body {
         font-size: 1.3rem;
         font-weight: 900;
         color: var(--copper);
-        opacity: 0.65;
         z-index: 2;
         pointer-events: none;
     }
@@ -3521,7 +3524,7 @@ body {
     font-size: 0.72rem;
     font-weight: 800;
     letter-spacing: 1.2px;
-    color: var(--copper);
+    color: var(--copper-light);
     background: var(--copper-subtle);
     border: 1px solid var(--copper-border);
     padding: 3px 9px;
@@ -3870,7 +3873,7 @@ body {
 .article-preview-tag {
     font-size: 0.72rem;
     font-weight: 800;
-    color: var(--copper);
+    color: var(--copper-light);
     background: var(--copper-subtle);
     border: 1px solid var(--copper-border);
     padding: 3px 9px;
@@ -3898,7 +3901,7 @@ body {
 }
 
 .article-read-link {
-    color: var(--copper);
+    color: var(--copper-hover);
     font-weight: 700;
     font-size: 0.88rem;
     text-transform: uppercase;
