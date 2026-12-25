@@ -11,7 +11,7 @@
  * (new page, new ?v= number on a form/tool asset). Old saved copies are deleted on activate.
  * Records people fill in live in IndexedDB/localStorage and are never touched by this file.
  */
-var VERSION = '2026-12-24-lp-2';
+var VERSION = '2026-12-24-lp-3';
 var PRECACHE_NAME = 'ba-precache-' + VERSION;
 var RUNTIME_NAME = 'ba-runtime-' + VERSION;
 var FONT_NAME = 'ba-fonts';
@@ -19,7 +19,7 @@ var FONT_NAME = 'ba-fonts';
 var PRECACHE = [
     '/',
     '/index.html',
-    '/assets/css/style.css?v=8',
+    '/assets/css/style.css?v=9',
     '/public/logos/approved/builder-ascent-favicon.png',
     '/public/icons/apple-touch-icon.png',
     '/offline.html',
@@ -97,7 +97,7 @@ var PRECACHE = [
     '/paths/index.html',
     '/paths/',
     '/assets/js/learning-paths.js?v=1',
-    '/assets/css/learning-paths.css?v=2',
+    '/assets/css/learning-paths.css?v=3',
     '/paths/new-foreman-30-days.html',
     '/paths/ready-to-lead.html',
     '/manifest.webmanifest',
