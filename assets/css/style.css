@@ -1322,6 +1322,25 @@ body {
     color: var(--text-light);
 }
 
+/* Links inside article body text (buttons and cards carry a class and are not affected) */
+.article-content a:not([class]):link,
+.article-content a:not([class]):visited {
+    color: var(--copper-light);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.article-content a:not([class]):hover {
+    color: var(--text-light);
+    text-decoration-thickness: 2px;
+}
+
+.article-content a:not([class]):focus-visible {
+    outline: 2px solid var(--copper-light);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
 @media (max-width: 768px) {
     .article-content {
         padding: 40px 25px;
