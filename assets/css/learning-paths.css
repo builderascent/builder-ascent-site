@@ -109,6 +109,7 @@
 /* ---------- Where to go next ---------- */
 .lp-page .lp-next p { color: var(--silver-text); line-height: 1.55; margin: 0; }
 .lp-page .lp-next .ft-jump { margin-top: 14px; }
+.lp-page .lp-related { margin: 0 0 14px; }
 
 /* ---------- Breakpoints ---------- */
 @media (min-width: 600px) {
