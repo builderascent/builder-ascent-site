@@ -9,6 +9,8 @@
 .lp-page .lp-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 0; }
 .lp-page .lp-print-btn { width: 100%; }
 .lp-page .lp-narrow { max-width: 820px; }
+/* Breadcrumb links: widen the hit area to at least 44px without moving the text. */
+.lp-page .ft-breadcrumb a { padding-left: 4px; padding-right: 4px; margin-left: -4px; margin-right: -4px; }
 
 /* ---------- Index cards ---------- */
 .lp-page .lp-cards { list-style: none; margin: 0; padding: 0; }
