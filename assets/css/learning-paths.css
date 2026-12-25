@@ -1,0 +1,136 @@
+/* Builder Ascent Learning Paths
+ * Loaded after style.css, field-tools.css and ai-toolbox.css on /paths/ pages only.
+ * Uses the live site tokens; declares no tokens and adds no new colour values.
+ * Everything is scoped to .lp-page.
+ */
+
+/* ---------- Header ---------- */
+.lp-page .lp-hero-badge { margin-bottom: 12px; }
+.lp-page .lp-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 0; }
+.lp-page .lp-print-btn { width: 100%; }
+.lp-page .lp-narrow { max-width: 820px; }
+
+/* ---------- Index cards ---------- */
+.lp-page .lp-cards { list-style: none; margin: 0; padding: 0; }
+.lp-page .lp-card { display: flex; flex-direction: column; }
+.lp-page .lp-card-meta { color: var(--silver-muted); font-size: 0.9rem; line-height: 1.45; margin: 0 0 6px; }
+.lp-page .lp-card-who { color: var(--silver-text); font-size: 0.95rem; line-height: 1.5; margin: 0 0 16px; }
+.lp-page .lp-card .ft-tool-cta { margin-top: auto; }
+
+/* ---------- Progress panel ---------- */
+.lp-page .lp-progress {
+    background: var(--surface-2);
+    border: 1px solid var(--steel-border);
+    border-radius: 10px;
+    padding: 16px;
+}
+.lp-page .lp-progress-title { font-family: var(--font-heading); font-size: 1.05rem; color: var(--silver-white); margin: 0 0 8px; }
+.lp-page .lp-progress-title:focus-visible { outline: 3px solid var(--ft-estimate); outline-offset: 3px; }
+.lp-page .lp-progress-count { color: var(--silver-white); font-size: 1rem; font-weight: 700; line-height: 1.5; margin: 0 0 10px; }
+.lp-page .lp-updated { color: var(--silver-text); font-size: 0.95rem; line-height: 1.5; margin: 0 0 10px; }
+.lp-page .lp-bar {
+    height: 10px;
+    background: var(--surface-1);
+    border: 1px solid var(--steel-border-bright);
+    border-radius: 6px;
+    overflow: hidden;
+    margin: 0 0 12px;
+}
+.lp-page .lp-bar-fill { display: block; height: 100%; width: 0; background: var(--copper); }
+.lp-page .lp-reset { width: 100%; min-height: 44px; margin: 0 0 12px; }
+.lp-page .lp-note {
+    color: var(--silver-text);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    border-left: 3px solid var(--copper);
+    padding-left: 12px;
+    margin: 0;
+}
+.lp-page .lp-note strong { color: var(--silver-white); }
+
+/* ---------- Steps ---------- */
+.lp-page .lp-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.lp-page .lp-step {
+    display: grid;
+    grid-template-columns: 30px minmax(0, 1fr);
+    gap: 10px 12px;
+    align-items: center;
+    background: var(--surface-3);
+    border: 1px solid var(--steel-border);
+    border-radius: 10px;
+    padding: 14px;
+    margin: 0;
+    scroll-margin-top: 110px;
+}
+.lp-page .lp-step > .ft-step { width: 30px; height: 30px; font-weight: 800; margin: 0; }
+.lp-page .lp-step-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; min-width: 0; }
+.lp-page .lp-type { color: var(--ft-calc); background: var(--ft-calc-bg); font-size: 0.72rem; margin-left: 0; }
+.lp-page .lp-min { color: var(--silver-muted); font-size: 0.85rem; }
+/* #8fd19e is the existing "ok" green (--ff-ok in field-forms.css); not a new value. */
+.lp-page .lp-done { color: #8fd19e; font-size: 0.9rem; font-weight: 800; }
+.lp-page .lp-step-body { grid-column: 1 / -1; display: grid; gap: 10px; min-width: 0; }
+.lp-page .lp-step-title {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    line-height: 1.3;
+    color: var(--silver-white);
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+.lp-page .lp-why, .lp-page .lp-task { color: var(--silver-text); font-size: 1rem; line-height: 1.55; margin: 0; }
+.lp-page .lp-why strong, .lp-page .lp-task strong { color: var(--silver-white); }
+.lp-page .lp-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+.lp-page .lp-check label {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    min-height: var(--ft-tap);
+    padding: 12px;
+    border: 1px solid var(--steel-border);
+    border-radius: 8px;
+    background: var(--surface-1);
+    cursor: pointer;
+    color: var(--silver-text);
+    font-size: 1rem;
+    line-height: 1.4;
+}
+.lp-page .lp-check input { width: 24px; height: 24px; flex: 0 0 24px; margin: 0; accent-color: var(--copper); }
+.lp-page .lp-check input:focus-visible { outline: 3px solid var(--ft-estimate); outline-offset: 3px; }
+.lp-page .lp-url, .lp-page .lp-check-print, .lp-page .lp-print-only { display: none; }
+
+/* ---------- Where to go next ---------- */
+.lp-page .lp-next p { color: var(--silver-text); line-height: 1.55; margin: 0; }
+.lp-page .lp-next .ft-jump { margin-top: 14px; }
+
+/* ---------- Breakpoints ---------- */
+@media (min-width: 600px) {
+    .lp-page .lp-print-btn, .lp-page .lp-reset { width: auto; }
+    .lp-page .lp-link { display: inline-flex; width: auto; justify-self: start; }
+}
+@media (min-width: 768px) {
+    .lp-page .lp-step { grid-template-columns: 36px minmax(0, 1fr); column-gap: 14px; padding: 20px; }
+    .lp-page .lp-step-body { grid-column: 2; }
+}
+
+/* ---------- Print: a paper checklist ---------- */
+@media print {
+    .lp-page .lp-progress, .lp-page .lp-check, .lp-page .lp-actions, .lp-page .lp-next,
+    .lp-page .lp-feedback, .lp-page .lp-done, .lp-page .ft-tool-cta { display: none !important; }
+    .lp-page .lp-print-only { display: block !important; margin: 8px 0 !important; }
+    .lp-page .lp-url { display: block !important; font-size: 9pt; font-weight: 400; }
+    .lp-page .lp-check-print { display: inline-block !important; font-size: 14pt; line-height: 1; }
+    .lp-page .lp-steps { gap: 8px; }
+    .lp-page .lp-step { break-inside: avoid; border: 1px solid #000 !important; padding: 10px !important; }
+    .lp-page h2 { break-after: avoid; }
+    .lp-page .lp-step > .ft-step { border: 2px solid #000 !important; }
+    .lp-page .lp-type { border: 1px solid #000 !important; }
+    .lp-page .lp-link { display: block !important; min-height: 0 !important; padding: 0 !important; border: none !important; text-align: left; }
+}
