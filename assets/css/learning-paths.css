@@ -64,7 +64,7 @@
 }
 .lp-page .lp-step > .ft-step { width: 30px; height: 30px; font-weight: 800; margin: 0; }
 .lp-page .lp-step-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; min-width: 0; }
-.lp-page .lp-type { color: var(--ft-calc); background: var(--ft-calc-bg); font-size: 0.72rem; margin-left: 0; }
+.lp-page .lp-type { color: var(--ft-calc); background: var(--ft-calc-bg); font-size: 0.72rem; margin-left: 0; text-transform: uppercase; }
 .lp-page .lp-min { color: var(--silver-muted); font-size: 0.85rem; }
 /* #8fd19e is the existing "ok" green (--ff-ok in field-forms.css); not a new value. */
 .lp-page .lp-done { color: #8fd19e; font-size: 0.9rem; font-weight: 800; }
