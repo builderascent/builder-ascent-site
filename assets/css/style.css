@@ -332,6 +332,18 @@ body {
     filter: brightness(1.05);
 }
 
+/* Keyboard focus ring for copper buttons: same 3px #7cc4ff ring with 3px offset
+   used by Field Tools, the AI Toolbox and Learning Paths. The offset puts the
+   ring on the dark page, not on the copper fill. */
+.btn-primary:focus-visible,
+.btn-copper:focus-visible,
+.start-here-btn.primary:focus-visible,
+.submit-btn:focus-visible,
+.bp-form-btn:focus-visible {
+    outline: 3px solid var(--ft-estimate, #7cc4ff);
+    outline-offset: 3px;
+}
+
 /* 
   HERO SECTION 
   WEBFLOW: Background Image set to "Cover", Position "Center". 
